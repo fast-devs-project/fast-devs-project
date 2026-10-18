@@ -2,7 +2,7 @@
   {
     "version": "3.4.3",
     "date": "2021",
-    "badge": "latest",
+    "badge": ["latest", "fix"],
     "highlights": [
       "Fix minori"
     ],
@@ -14,7 +14,7 @@
   {
     "version": "2.2.5",
     "date": "2021",
-    "badge": "latest",
+    "badge": ["latest", "fix"],
     "highlights": [
       "Fix minori"
     ],
@@ -26,7 +26,7 @@
   {
     "version": "3.4.2",
     "date": "2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix generici minori"
     ],
@@ -38,7 +38,7 @@
   {
     "version": "3.4.1",
     "date": "2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Risolti i problemi di crash su Apple Watch 3"
     ],
@@ -64,7 +64,7 @@
   {
     "version": "3.3.3",
     "date": "2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Risolto un problema riguardante la visualizzazione delle pagine su iPad"
     ],
@@ -76,7 +76,7 @@
   {
     "version": "3.3.2",
     "date": "2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix dimensione pagina errata se cambio opzione full screen e poi attivato zoom",
       "Alert di flash news non si aggiorna se lasciato aperto quello precedente"
@@ -90,7 +90,7 @@
   {
     "version": "3.3.1",
     "date": "2020",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Corretto un bug che su Apple Watch provocava il caricamento infinito delle news"
     ],
@@ -122,7 +122,7 @@
   {
     "version": "3.2.2",
     "date": "2020",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix al comparto notifiche e ai widget"
     ],
@@ -228,7 +228,7 @@
   {
     "version": "2.0.4",
     "date": "2020",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Bug caricamento preferiti iniziali",
       "Bug caricamento pagine dalla 200 alla 300 per le regioni"
@@ -256,7 +256,7 @@
   {
     "version": "2.0.2",
     "date": "2020",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix crash durante ricerche consecutive",
       "Fix visualizzazione dettaglio notizia su Apple Watch",
@@ -272,7 +272,7 @@
   {
     "version": "2.0.1",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix visualizzazione pagine su iPad"
     ],
@@ -352,7 +352,7 @@
   {
     "version": "1.7.1",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix messaggio di update che continuava ad apparire",
       "Fix tabella impostazioni che apriva le pagine sbagliate"
@@ -382,7 +382,7 @@
   {
     "version": "1.6.3",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Risolto crash al premere il tasto lente su iOS 12"
     ],
@@ -394,7 +394,7 @@
   {
     "version": "1.6.2",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix altezza banner \"ultima ora\" su iPad",
       "Corretta altezza fittedsheet per ricerca pagine",
@@ -412,7 +412,7 @@
   {
     "version": "1.6.1",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Miglioramenti minori all'interfaccia e fix minori"
     ],
@@ -450,7 +450,7 @@
   {
     "version": "1.4.1",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix pulsanti interattivi in caso di rotazione iPad"
     ],
@@ -494,7 +494,7 @@
   {
     "version": "1.2.1",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Risolto un problema con il tasto indietro/avanti per le sottopagine"
     ],
@@ -582,7 +582,7 @@
   {
     "version": "1.0.3",
     "date": "2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix per la ricerca delle pagine"
     ],
@@ -624,7 +624,7 @@
   {
     "version": "1.0.0",
     "date": "2019",
-    "badge": null,
+    "badge": "first",
     "highlights": [
       "Rilascio iniziale",
       "Collegamento ultra veloce alle pagine del Televideo RAI",

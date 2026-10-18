@@ -1,9 +1,33 @@
 [
   {
+    "version": "27.0.1",
+    "platform": "ios",
+    "date": "18/10/2026",
+    "badge": ["latest", "fix"],
+    "highlights": [
+      "Risolto un problema che impediva il corretto funzionamento degli acquisti in-app"
+    ],
+    "highlights_en": [
+      "Fixed an issue that prevented in-app purchases from working correctly"
+    ]
+  },
+  {
+    "version": "27.0.1",
+    "platform": "macos",
+    "date": "18/10/2026",
+    "badge": ["latest", "fix"],
+    "highlights": [
+      "Risolto un problema che impediva il corretto funzionamento degli acquisti in-app"
+    ],
+    "highlights_en": [
+      "Fixed an issue that prevented in-app purchases from working correctly"
+    ]
+  },
+  {
     "version": "27.0.0",
     "platform": "ios",
     "date": "14/10/2026",
-    "badge": ["latest", "major"],
+    "badge": "major",
     "highlights": [
       "Possibilità di visualizzare i principali dati del proprio device sull'app per Mac o browser web",
       "Aggiunto il supporto ad iOS 27 e il supporto preliminare all’iPhone Duo",
@@ -41,7 +65,7 @@
     "version": "27.0.0",
     "platform": "macos",
     "date": "14/10/2026",
-    "badge": ["latest", "major"],
+    "badge": "major",
     "highlights": [
       "Aggiunto il supporto a macOS 27 Golden Gate",
       "Nuova dashboard integrata per consultare i dati di un iPhone o iPad sulla stessa rete, con rilevamento automatico del dispositivo",
@@ -89,7 +113,7 @@
     "version": "26.6.3",
     "platform": "macos",
     "date": "10/07/2026",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Correzioni di bug minori e miglioramenti delle prestazioni"
     ],
@@ -101,7 +125,7 @@
     "version": "26.6.2",
     "platform": "macos",
     "date": "04/07/2026",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Correzioni di bug minori e miglioramenti delle prestazioni"
     ],
@@ -356,7 +380,7 @@
   {
     "version": "10.0.1",
     "date": "03/10/2024",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Due bug fix minori"
     ],
@@ -368,7 +392,7 @@
   {
     "version": "10.0.0",
     "date": "01/10/2024",
-    "badge": null,
+    "badge": "major",
     "highlights": [
       "Supporto iPhone 16",
       "Live Activity RAM (aggiornamento ogni 10 secondi)",
@@ -478,7 +502,7 @@
   {
     "version": "9.0.0",
     "date": "09/03/2024",
-    "badge": null,
+    "badge": "major",
     "highlights": [
       "Compatibilità Apple Watch (watchOS 10+)",
       "App nativa SwiftUI per watchOS",
@@ -522,7 +546,7 @@
   {
     "version": "8.3.2",
     "date": "02/01/2024",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix minori"
     ],
@@ -622,7 +646,7 @@
   {
     "version": "8.0.1",
     "date": "2023",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix crash pulizia RAM",
       "Fix sezione Network",
@@ -638,7 +662,7 @@
   {
     "version": "8.0.0",
     "date": "2023",
-    "badge": null,
+    "badge": "major",
     "highlights": [
       "Widget StandBy Mode (iOS 17)",
       "Grafici SwiftUI",
@@ -668,7 +692,7 @@
   {
     "version": "7.1.0",
     "date": "2023",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Bug fix versione Mac"
     ],
@@ -732,7 +756,7 @@
   {
     "version": "6.0.1",
     "date": "2022",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix UI iPad",
       "Fix light/dark mode"
@@ -760,7 +784,7 @@
   {
     "version": "5.5.1",
     "date": "2022",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Bug fix iPad"
     ],
@@ -846,7 +870,7 @@
   {
     "version": "5.1.1",
     "date": "2022",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Piccoli fix"
     ],
@@ -872,7 +896,7 @@
   {
     "version": "5.0.1",
     "date": "2022",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix pulizia RAM"
     ],
@@ -1030,7 +1054,7 @@
   {
     "version": "3.9.1",
     "date": "2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix crash all'avvio"
     ],
@@ -1170,7 +1194,7 @@
   {
     "version": "3.0.0",
     "date": "2021",
-    "badge": null,
+    "badge": "major",
     "highlights": [
       "Test Kit (sensori hardware)",
       "Supporto Apple Pencil, torcia, coprocessore di movimento",
@@ -1186,7 +1210,7 @@
   {
     "version": "2.11.0",
     "date": "2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix minori"
     ],
@@ -1358,7 +1382,7 @@
   {
     "version": "2.1.1",
     "date": "2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix acquisti in-app"
     ],
@@ -1384,7 +1408,7 @@
   {
     "version": "2.0.0",
     "date": "2021",
-    "badge": null,
+    "badge": "major",
     "highlights": [
       "Report Kit (PDF)",
       "Info zoom schermo",

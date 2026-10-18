@@ -2,7 +2,7 @@
   {
     "version": "5.7.2",
     "date": "21/09/2023",
-    "badge": "latest",
+    "badge": ["latest", "fix"],
     "highlights": [
       "Fix grafica su dispositivi meno recenti"
     ],
@@ -13,7 +13,7 @@
   {
     "version": "5.7.1",
     "date": "16/09/2023",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix pagina previsioni OpenWeatherMap"
     ],
@@ -52,7 +52,7 @@
   {
     "version": "5.3.0",
     "date": "15/02/2022",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Miglioramenti performance iOS 15",
       "Fix previsioni LaMMA"
@@ -65,7 +65,7 @@
   {
     "version": "5.2.2",
     "date": "29/10/2021",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix generali"
     ],
@@ -291,7 +291,7 @@
   {
     "version": "2.3.1",
     "date": "29/01/2019",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Fix notifica Apple Watch senza internet",
       "Fix shortcut 3D Touch sull'icona",
@@ -373,7 +373,7 @@
   {
     "version": "2.0.1",
     "date": "02/11/2018",
-    "badge": null,
+    "badge": "fix",
     "highlights": [
       "Bug fix"
     ],
