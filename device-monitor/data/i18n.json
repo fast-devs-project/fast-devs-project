@@ -79,6 +79,8 @@
     "hero.aria.badges": "Caratteristiche principali",
     "stats.aria": "Statistiche",
     "gallery.aria.tabs": "Galleria screenshot per dispositivo",
+    "gallery.aria.iphoneTabs": "Modelli di iPhone",
+    "gallery.duo.empty": "Screenshot in arrivo.",
     "footer.aria.links": "Link footer",
     "footer.aria.lang": "Lingua",
     "lightbox.aria": "Visualizzatore immagini"
@@ -163,6 +165,8 @@
     "hero.aria.badges": "Key features",
     "stats.aria": "Statistics",
     "gallery.aria.tabs": "Screenshot gallery by device",
+    "gallery.aria.iphoneTabs": "iPhone models",
+    "gallery.duo.empty": "Screenshots coming soon.",
     "footer.aria.links": "Footer links",
     "footer.aria.lang": "Language",
     "lightbox.aria": "Image viewer"

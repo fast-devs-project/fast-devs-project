@@ -903,19 +903,48 @@ body::before {
   transition: all var(--transition);
 }
 
-.gallery-tab.active,
+.gallery-tab[aria-selected='true'],
 .gallery-tab:hover {
   background: var(--accent-blue);
   border-color: var(--accent-blue);
   color: white;
 }
 
-.gallery-panel {
-  display: none;
+.gallery-subtabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-top: -1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
 }
 
-.gallery-panel.active {
-  display: block;
+.gallery-subtab {
+  min-height: 44px;
+  padding: 0.5rem;
+  border-bottom: 2px solid transparent;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.gallery-subtab:hover,
+.gallery-subtab[aria-selected='true'] {
+  color: var(--text-primary);
+}
+
+.gallery-subtab[aria-selected='true'] {
+  border-bottom-color: var(--accent-blue);
+}
+
+.gallery-subtab:focus-visible {
+  outline: 2px solid var(--accent-blue);
+  outline-offset: -2px;
+}
+
+.gallery-empty {
+  padding-block: 1rem;
+  color: var(--text-secondary);
 }
 
 .gallery-grid {
@@ -954,6 +983,16 @@ body::before {
   height: 100%;
   object-fit: cover;
   transition: transform var(--transition);
+}
+
+.duo-grid .gallery-thumb {
+  align-self: start;
+  aspect-ratio: auto;
+}
+
+.duo-grid .gallery-thumb img {
+  height: auto;
+  aspect-ratio: auto 499/1080;
 }
 
 /* Watch: preview dedicate, non vanno ritagliate */

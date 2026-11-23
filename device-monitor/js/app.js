@@ -207,20 +207,64 @@ async function renderCompatibility() {
 /* ============================================================
    RENDER — GALLERY
    ============================================================ */
+function initGalleryTabs(tabList) {
+  const tabs = Array.from(tabList.querySelectorAll('[role="tab"]'));
+  const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+
+  function selectTab(index) {
+    tabs.forEach((tab, i) => {
+      tab.setAttribute('aria-selected', i === index);
+      tab.tabIndex = i === index ? 0 : -1;
+      panels[i].hidden = i !== index;
+    });
+    const panel = panels[index];
+    observeLazyMedia(panel.querySelector('[role="tabpanel"]:not([hidden])') || panel);
+  }
+
+  tabList.addEventListener('click', e => {
+    const index = tabs.indexOf(e.target.closest('[role="tab"]'));
+    if (index !== -1) selectTab(index);
+  });
+
+  tabList.addEventListener('keydown', e => {
+    const index = tabs.indexOf(e.target);
+    if (index === -1) return;
+    let next;
+    switch (e.key) {
+      case 'ArrowLeft': next = (index + tabs.length - 1) % tabs.length; break;
+      case 'ArrowRight': next = (index + 1) % tabs.length; break;
+      case 'Home': next = 0; break;
+      case 'End': next = tabs.length - 1; break;
+      default: return;
+    }
+    e.preventDefault();
+    selectTab(next);
+    tabs[next].focus();
+  });
+}
+
 async function renderGallery() {
   const data = await loadJSON('data/gallery.json');
   const container = document.getElementById('gallery-container');
   const tabsEl = document.getElementById('gallery-tabs');
-  if (!container || !data) return;
+  if (!container || !tabsEl || !data) return;
 
   const sections = Object.entries(data);
 
-  /* build tabs */
-  tabsEl.innerHTML = sections.map(([key, sec], i) => `
-    <button class="gallery-tab${i === 0 ? ' active' : ''}" role="tab"
-            aria-selected="${i === 0}" aria-controls="gallery-panel-${key}"
-            data-tab="${key}">${sec.label}</button>
-  `).join('');
+  function renderTab(key, label, selected, style = 'gallery-tab') {
+    return `
+      <button class="${style}" type="button" id="gallery-tab-${key}" role="tab"
+              aria-selected="${selected}" aria-controls="gallery-panel-${key}"
+              tabindex="${selected ? 0 : -1}">${label}</button>`;
+  }
+
+  function renderPanel(key, content, selected, focusable = false) {
+    return `
+      <div id="gallery-panel-${key}" role="tabpanel" aria-labelledby="gallery-tab-${key}"
+           ${selected ? '' : 'hidden'}${focusable ? ' tabindex="0"' : ''}>${content}</div>`;
+  }
+
+  tabsEl.innerHTML = sections.map(([key, sec], i) => renderTab(key, sec.label, i === 0)).join('');
 
   /* video preview — prima card delle rispettive griglie */
   const SECTION_VIDEOS = {
@@ -236,17 +280,17 @@ async function renderGallery() {
     },
   };
 
-  /* build panels */
-  container.innerHTML = sections.map(([key, sec], i) => {
+  function renderGrid(key, screenshots) {
     const gridClass = key === 'ipad' ? 'ipad-grid'
       : key === 'watch' ? 'watch-grid'
-        : key === 'mac' ? 'mac-grid' : '';
+        : key === 'mac' ? 'mac-grid'
+          : key === 'iphone-duo' ? 'duo-grid' : '';
     const ratio = key === 'ipad' ? '1280/960'
       : key === 'watch' ? '5/8'
         : key === 'mac' ? '16/10' : '499/1080';
 
     /* data-alt-it/en: applyLang aggiorna le didascalie senza ridisegnare (e ricaricare) la galleria */
-    const thumbs = sec.screenshots.map(s => {
+    const thumbs = screenshots.map(s => {
       const alt = (_currentLang === 'en' && s.alt_en) ? s.alt_en : s.alt;
       return `
       <div class="gallery-thumb" style="--thumb-ratio:${ratio}" role="button"
@@ -278,48 +322,46 @@ async function renderGallery() {
         </div>
       </div>` : '';
 
-    return `
-      <div class="gallery-panel${i === 0 ? ' active' : ''}" id="gallery-panel-${key}" role="tabpanel"
-           data-panel="${key}">
-        <div class="gallery-grid ${gridClass}">${videoHtml}${thumbs}</div>
-      </div>`;
+    return `<div class="gallery-grid ${gridClass}">${videoHtml}${thumbs}</div>`;
+  }
+
+  container.innerHTML = sections.map(([key, sec], i) => {
+    const grid = renderGrid(key, sec.screenshots);
+    if (key !== 'iphone' || !sec.duo) return renderPanel(key, grid, i === 0);
+
+    const duoEmpty = sec.duo.screenshots.length === 0;
+    const duoContent = duoEmpty
+      ? `<p class="gallery-empty" data-i18n="gallery.duo.empty">${t('gallery.duo.empty')}</p>`
+      : renderGrid('iphone-duo', sec.duo.screenshots);
+    return renderPanel(key, `
+      <div class="gallery-subtabs" role="tablist" aria-label="${t('gallery.aria.iphoneTabs')}"
+           data-i18n-aria="gallery.aria.iphoneTabs">
+        ${renderTab('iphone-standard', sec.label, true, 'gallery-subtab')}
+        ${renderTab('iphone-duo', sec.duo.label, false, 'gallery-subtab')}
+      </div>
+      ${renderPanel('iphone-standard', grid, true)}
+      ${renderPanel('iphone-duo', duoContent, false, duoEmpty)}`, i === 0);
   }).join('');
 
-  observeLazyMedia(container.querySelector('.gallery-panel.active'));
-
-  /* tabs click */
-  tabsEl.addEventListener('click', e => {
-    const btn = e.target.closest('.gallery-tab');
-    if (!btn) return;
-    tabsEl.querySelectorAll('.gallery-tab').forEach(t => {
-      t.classList.toggle('active', t === btn);
-      t.setAttribute('aria-selected', t === btn);
-    });
-    const panelKey = btn.dataset.tab;
-    container.querySelectorAll('.gallery-panel').forEach(p => {
-      p.classList.toggle('active', p.dataset.panel === panelKey);
-    });
-    observeLazyMedia(container.querySelector(`.gallery-panel[data-panel="${panelKey}"]`));
-  });
+  initGalleryTabs(tabsEl);
+  const subtabs = container.querySelector('.gallery-subtabs');
+  if (subtabs) initGalleryTabs(subtabs);
+  const firstGrid = container.querySelector('.gallery-grid');
+  if (firstGrid) observeLazyMedia(firstGrid);
 
   /* lightbox — apre con indice, esclude le card video */
-  container.addEventListener('click', e => {
+  function showScreenshot(e) {
     const thumb = e.target.closest('.gallery-thumb');
     if (!thumb || thumb.classList.contains('is-video')) return;
-    const panel = thumb.closest('.gallery-panel');
-    const thumbs = Array.from(panel.querySelectorAll('.gallery-thumb:not(.is-video)'));
-    const idx = thumbs.indexOf(thumb);
-    openLightbox(thumbs, idx);
-  });
+    e.preventDefault();
+    const grid = thumb.closest('.gallery-grid');
+    const thumbs = Array.from(grid.querySelectorAll('.gallery-thumb:not(.is-video)'));
+    openLightbox(thumbs, thumbs.indexOf(thumb));
+  }
 
+  container.addEventListener('click', showScreenshot);
   container.addEventListener('keydown', e => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      const thumb = e.target.closest('.gallery-thumb');
-      if (!thumb || thumb.classList.contains('is-video')) return;
-      const panel = thumb.closest('.gallery-panel');
-      const thumbs = Array.from(panel.querySelectorAll('.gallery-thumb:not(.is-video)'));
-      openLightbox(thumbs, thumbs.indexOf(thumb));
-    }
+    if (e.key === 'Enter' || e.key === ' ') showScreenshot(e);
   });
 }
 

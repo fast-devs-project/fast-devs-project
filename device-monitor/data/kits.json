@@ -75,6 +75,7 @@
     "description_en": "Test hardware, sensors and networks on iPhone, iPad and Mac, with tests depending on your device.",
     "features": [
       "Bluetooth, Microfono, Volume, Altoparlanti e Fotocamera",
+      "Test della GPU “WebGL Rendering”",
       "Strumenti di rete: Ping, Traceroute, DNS Lookup, Acid3, Speed Test e scansione dei dispositivi di rete",
       {
         "platform": "iPhone e iPad",
@@ -100,6 +101,7 @@
     ],
     "features_en": [
       "Bluetooth, Microphone, Volume, Speakers and Camera",
+      "“WebGL Rendering” GPU test",
       "Network tools: Ping, Traceroute, DNS Lookup, Acid3, Speed Test and network device scanning",
       {
         "platform": "iPhone and iPad",

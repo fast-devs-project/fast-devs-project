@@ -1,54 +1,58 @@
 {
   "iphone": {
     "label": "iPhone",
+    "duo": {
+      "label": "iPhone Duo",
+      "screenshots": []
+    },
     "screenshots": [
       {
-        "url": "images/screenshots/iphone/iphone-0.webp",
+        "url": "images/screenshots/iphone/standard/iphone-0.webp",
         "alt": "Device Monitor² su iPhone – Schermata principale",
         "alt_en": "Device Monitor² on iPhone – Home screen"
       },
       {
-        "url": "images/screenshots/iphone/iphone-1.webp",
+        "url": "images/screenshots/iphone/standard/iphone-1.webp",
         "alt": "Device Monitor² su iPhone – Pannello RAM",
         "alt_en": "Device Monitor² on iPhone – RAM panel"
       },
       {
-        "url": "images/screenshots/iphone/iphone-2.webp",
+        "url": "images/screenshots/iphone/standard/iphone-2.webp",
         "alt": "Device Monitor² su iPhone – Pannello CPU",
         "alt_en": "Device Monitor² on iPhone – CPU panel"
       },
       {
-        "url": "images/screenshots/iphone/iphone-3.webp",
+        "url": "images/screenshots/iphone/standard/iphone-3.webp",
         "alt": "Device Monitor² su iPhone – Pannello Batteria",
         "alt_en": "Device Monitor² on iPhone – Battery panel"
       },
       {
-        "url": "images/screenshots/iphone/iphone-4.webp",
+        "url": "images/screenshots/iphone/standard/iphone-4.webp",
         "alt": "Device Monitor² su iPhone – Pannello Network",
         "alt_en": "Device Monitor² on iPhone – Network panel"
       },
       {
-        "url": "images/screenshots/iphone/iphone-5.webp",
+        "url": "images/screenshots/iphone/standard/iphone-5.webp",
         "alt": "Device Monitor² su iPhone – Test sensori",
         "alt_en": "Device Monitor² on iPhone – Sensor tests"
       },
       {
-        "url": "images/screenshots/iphone/iphone-6.webp",
+        "url": "images/screenshots/iphone/standard/iphone-6.webp",
         "alt": "Device Monitor² su iPhone – Widget",
         "alt_en": "Device Monitor² on iPhone – Widgets"
       },
       {
-        "url": "images/screenshots/iphone/iphone-7.webp",
+        "url": "images/screenshots/iphone/standard/iphone-7.webp",
         "alt": "Device Monitor² su iPhone – Pannello Storage",
         "alt_en": "Device Monitor² on iPhone – Storage panel"
       },
       {
-        "url": "images/screenshots/iphone/iphone-8.webp",
+        "url": "images/screenshots/iphone/standard/iphone-8.webp",
         "alt": "Device Monitor² su iPhone – Pannello Display",
         "alt_en": "Device Monitor² on iPhone – Display panel"
       },
       {
-        "url": "images/screenshots/iphone/iphone-9.webp",
+        "url": "images/screenshots/iphone/standard/iphone-9.webp",
         "alt": "Device Monitor² su iPhone – Schermata 10",
         "alt_en": "Device Monitor² on iPhone – Screen 10"
       }
