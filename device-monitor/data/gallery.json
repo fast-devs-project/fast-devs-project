@@ -3,58 +3,109 @@
     "label": "iPhone",
     "duo": {
       "label": "iPhone Duo",
-      "screenshots": []
+      "screenshots": [
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-0.webp",
+          "alt": "Device Monitor² su iPhone Duo – Informazioni sul dispositivo e sui sensori",
+          "alt_en": "Device Monitor² on iPhone Duo – Device and sensor information"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-1.webp",
+          "alt": "Device Monitor² su iPhone Duo – Utilizzo della RAM e dello spazio di archiviazione",
+          "alt_en": "Device Monitor² on iPhone Duo – RAM and storage usage"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-2.webp",
+          "alt": "Device Monitor² su iPhone Duo – Monitoraggio di CPU, GPU e rete",
+          "alt_en": "Device Monitor² on iPhone Duo – CPU, GPU and network monitoring"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-3.webp",
+          "alt": "Device Monitor² su iPhone Duo – Informazioni su batteria, display e fotocamere",
+          "alt_en": "Device Monitor² on iPhone Duo – Battery, display and camera information"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-4.webp",
+          "alt": "Device Monitor² su iPhone Duo – Widget per la schermata Home",
+          "alt_en": "Device Monitor² on iPhone Duo – Home Screen widgets"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-5.webp",
+          "alt": "Device Monitor² su iPhone Duo – Widget per la schermata di blocco",
+          "alt_en": "Device Monitor² on iPhone Duo – Lock Screen widgets"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-6.webp",
+          "alt": "Device Monitor² su iPhone Duo – Visualizzatore dei dati di analisi di iOS",
+          "alt_en": "Device Monitor² on iPhone Duo – iOS analytics viewer"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-7.webp",
+          "alt": "Device Monitor² su iPhone Duo – Test Kit per la diagnostica hardware",
+          "alt_en": "Device Monitor² on iPhone Duo – Hardware diagnostics with Test Kit"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-8.webp",
+          "alt": "Device Monitor² su iPhone Duo – Esportazione dei dati con Report Kit",
+          "alt_en": "Device Monitor² on iPhone Duo – Data export with Report Kit"
+        },
+        {
+          "url": "images/screenshots/iphone/duo/iphone-duo-9.webp",
+          "alt": "Device Monitor² su iPhone Duo – Opzioni di personalizzazione",
+          "alt_en": "Device Monitor² on iPhone Duo – Customization options"
+        }
+      ]
     },
     "screenshots": [
       {
         "url": "images/screenshots/iphone/standard/iphone-0.webp",
-        "alt": "Device Monitor² su iPhone – Schermata principale",
-        "alt_en": "Device Monitor² on iPhone – Home screen"
+        "alt": "Device Monitor² su iPhone – Informazioni sul dispositivo e sui sensori",
+        "alt_en": "Device Monitor² on iPhone – Device and sensor information"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-1.webp",
-        "alt": "Device Monitor² su iPhone – Pannello RAM",
-        "alt_en": "Device Monitor² on iPhone – RAM panel"
+        "alt": "Device Monitor² su iPhone – Utilizzo della RAM e dello spazio di archiviazione",
+        "alt_en": "Device Monitor² on iPhone – RAM and storage usage"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-2.webp",
-        "alt": "Device Monitor² su iPhone – Pannello CPU",
-        "alt_en": "Device Monitor² on iPhone – CPU panel"
+        "alt": "Device Monitor² su iPhone – Monitoraggio di CPU, GPU e rete",
+        "alt_en": "Device Monitor² on iPhone – CPU, GPU and network monitoring"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-3.webp",
-        "alt": "Device Monitor² su iPhone – Pannello Batteria",
-        "alt_en": "Device Monitor² on iPhone – Battery panel"
+        "alt": "Device Monitor² su iPhone – Informazioni su batteria, display e fotocamere",
+        "alt_en": "Device Monitor² on iPhone – Battery, display and camera information"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-4.webp",
-        "alt": "Device Monitor² su iPhone – Pannello Network",
-        "alt_en": "Device Monitor² on iPhone – Network panel"
+        "alt": "Device Monitor² su iPhone – Widget per la schermata Home",
+        "alt_en": "Device Monitor² on iPhone – Home Screen widgets"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-5.webp",
-        "alt": "Device Monitor² su iPhone – Test sensori",
-        "alt_en": "Device Monitor² on iPhone – Sensor tests"
+        "alt": "Device Monitor² su iPhone – Widget per la schermata di blocco",
+        "alt_en": "Device Monitor² on iPhone – Lock Screen widgets"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-6.webp",
-        "alt": "Device Monitor² su iPhone – Widget",
-        "alt_en": "Device Monitor² on iPhone – Widgets"
+        "alt": "Device Monitor² su iPhone – Visualizzatore dei dati di analisi di iOS",
+        "alt_en": "Device Monitor² on iPhone – iOS analytics viewer"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-7.webp",
-        "alt": "Device Monitor² su iPhone – Pannello Storage",
-        "alt_en": "Device Monitor² on iPhone – Storage panel"
+        "alt": "Device Monitor² su iPhone – Test Kit per la diagnostica hardware",
+        "alt_en": "Device Monitor² on iPhone – Hardware diagnostics with Test Kit"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-8.webp",
-        "alt": "Device Monitor² su iPhone – Pannello Display",
-        "alt_en": "Device Monitor² on iPhone – Display panel"
+        "alt": "Device Monitor² su iPhone – Esportazione dei dati con Report Kit",
+        "alt_en": "Device Monitor² on iPhone – Data export with Report Kit"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-9.webp",
-        "alt": "Device Monitor² su iPhone – Schermata 10",
-        "alt_en": "Device Monitor² on iPhone – Screen 10"
+        "alt": "Device Monitor² su iPhone – Opzioni di personalizzazione",
+        "alt_en": "Device Monitor² on iPhone – Customization options"
       }
     ]
   },
@@ -63,48 +114,53 @@
     "screenshots": [
       {
         "url": "images/screenshots/ipad/ipad-0.webp",
-        "alt": "Device Monitor² su iPad – Schermata principale",
-        "alt_en": "Device Monitor² on iPad – Home screen"
+        "alt": "Device Monitor² su iPad – Informazioni sul dispositivo e sui sensori",
+        "alt_en": "Device Monitor² on iPad – Device and sensor information"
       },
       {
         "url": "images/screenshots/ipad/ipad-1.webp",
-        "alt": "Device Monitor² su iPad – Pannello RAM",
-        "alt_en": "Device Monitor² on iPad – RAM panel"
+        "alt": "Device Monitor² su iPad – Utilizzo della RAM e dello spazio di archiviazione",
+        "alt_en": "Device Monitor² on iPad – RAM and storage usage"
       },
       {
         "url": "images/screenshots/ipad/ipad-2.webp",
-        "alt": "Device Monitor² su iPad – Pannello CPU",
-        "alt_en": "Device Monitor² on iPad – CPU panel"
+        "alt": "Device Monitor² su iPad – Monitoraggio di CPU, GPU e rete",
+        "alt_en": "Device Monitor² on iPad – CPU, GPU and network monitoring"
       },
       {
         "url": "images/screenshots/ipad/ipad-3.webp",
-        "alt": "Device Monitor² su iPad – Pannello Batteria",
-        "alt_en": "Device Monitor² on iPad – Battery panel"
+        "alt": "Device Monitor² su iPad – Informazioni su batteria, display e fotocamere",
+        "alt_en": "Device Monitor² on iPad – Battery, display and camera information"
       },
       {
         "url": "images/screenshots/ipad/ipad-4.webp",
-        "alt": "Device Monitor² su iPad – Pannello Network",
-        "alt_en": "Device Monitor² on iPad – Network panel"
+        "alt": "Device Monitor² su iPad – Widget per la schermata Home",
+        "alt_en": "Device Monitor² on iPad – Home Screen widgets"
       },
       {
         "url": "images/screenshots/ipad/ipad-5.webp",
-        "alt": "Device Monitor² su iPad – Test sensori",
-        "alt_en": "Device Monitor² on iPad – Sensor tests"
+        "alt": "Device Monitor² su iPad – Widget per la schermata di blocco",
+        "alt_en": "Device Monitor² on iPad – Lock Screen widgets"
       },
       {
         "url": "images/screenshots/ipad/ipad-6.webp",
-        "alt": "Device Monitor² su iPad – Schermata 7",
-        "alt_en": "Device Monitor² on iPad – Screen 7"
+        "alt": "Device Monitor² su iPad – Visualizzatore dei dati di analisi di iPadOS",
+        "alt_en": "Device Monitor² on iPad – iPadOS analytics viewer"
       },
       {
         "url": "images/screenshots/ipad/ipad-7.webp",
-        "alt": "Device Monitor² su iPad – Storage",
-        "alt_en": "Device Monitor² on iPad – Storage"
+        "alt": "Device Monitor² su iPad – Test Kit per la diagnostica hardware",
+        "alt_en": "Device Monitor² on iPad – Hardware diagnostics with Test Kit"
       },
       {
         "url": "images/screenshots/ipad/ipad-8.webp",
-        "alt": "Device Monitor² su iPad – Display",
-        "alt_en": "Device Monitor² on iPad – Display"
+        "alt": "Device Monitor² su iPad – Esportazione dei dati con Report Kit",
+        "alt_en": "Device Monitor² on iPad – Data export with Report Kit"
+      },
+      {
+        "url": "images/screenshots/ipad/ipad-9.webp",
+        "alt": "Device Monitor² su iPad – Opzioni di personalizzazione",
+        "alt_en": "Device Monitor² on iPad – Customization options"
       }
     ]
   },
@@ -113,53 +169,53 @@
     "screenshots": [
       {
         "url": "images/screenshots/watch/watch-1.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 1",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 1"
+        "alt": "Device Monitor² su Apple Watch – Informazioni sul dispositivo",
+        "alt_en": "Device Monitor² on Apple Watch – Device information"
       },
       {
         "url": "images/screenshots/watch/watch-2.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 2",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 2"
+        "alt": "Device Monitor² su Apple Watch – Sensori disponibili",
+        "alt_en": "Device Monitor² on Apple Watch – Available sensors"
       },
       {
         "url": "images/screenshots/watch/watch-3.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 3",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 3"
+        "alt": "Device Monitor² su Apple Watch – Utilizzo della RAM",
+        "alt_en": "Device Monitor² on Apple Watch – RAM usage"
       },
       {
         "url": "images/screenshots/watch/watch-4.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 4",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 4"
+        "alt": "Device Monitor² su Apple Watch – Spazio di archiviazione utilizzato e libero",
+        "alt_en": "Device Monitor² on Apple Watch – Used and free storage"
       },
       {
         "url": "images/screenshots/watch/watch-5.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 5",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 5"
+        "alt": "Device Monitor² su Apple Watch – Utilizzo della CPU",
+        "alt_en": "Device Monitor² on Apple Watch – CPU usage"
       },
       {
         "url": "images/screenshots/watch/watch-6.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 6",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 6"
+        "alt": "Device Monitor² su Apple Watch – Utilizzo dei singoli core della CPU",
+        "alt_en": "Device Monitor² on Apple Watch – CPU usage per core"
       },
       {
         "url": "images/screenshots/watch/watch-7.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 7",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 7"
+        "alt": "Device Monitor² su Apple Watch – Traffico di rete in download e upload",
+        "alt_en": "Device Monitor² on Apple Watch – Network download and upload speeds"
       },
       {
         "url": "images/screenshots/watch/watch-8.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 8",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 8"
+        "alt": "Device Monitor² su Apple Watch – Dimensioni e risoluzione del display",
+        "alt_en": "Device Monitor² on Apple Watch – Display size and resolution"
       },
       {
         "url": "images/screenshots/watch/watch-9.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 9",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 9"
+        "alt": "Device Monitor² su Apple Watch – Complicazioni sul quadrante",
+        "alt_en": "Device Monitor² on Apple Watch – Watch face complications"
       },
       {
         "url": "images/screenshots/watch/watch-10.webp",
-        "alt": "Device Monitor² su Apple Watch – Schermata 10",
-        "alt_en": "Device Monitor² on Apple Watch – Screen 10"
+        "alt": "Device Monitor² su Apple Watch – Widget nella raccolta smart",
+        "alt_en": "Device Monitor² on Apple Watch – Smart Stack widgets"
       }
     ]
   },

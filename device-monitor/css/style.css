@@ -953,9 +953,10 @@ body::before {
   grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
 }
 
+.gallery-grid.duo-grid,
 .gallery-grid.ipad-grid,
 .gallery-grid.mac-grid {
-  grid-template-columns: repeat(auto-fill, minmax(355px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 355px), 1fr));
 }
 
 .gallery-grid.watch-grid {
@@ -983,16 +984,6 @@ body::before {
   height: 100%;
   object-fit: cover;
   transition: transform var(--transition);
-}
-
-.duo-grid .gallery-thumb {
-  align-self: start;
-  aspect-ratio: auto;
-}
-
-.duo-grid .gallery-thumb img {
-  height: auto;
-  aspect-ratio: auto 499/1080;
 }
 
 /* Watch: preview dedicate, non vanno ritagliate */

@@ -286,8 +286,9 @@ async function renderGallery() {
         : key === 'mac' ? 'mac-grid'
           : key === 'iphone-duo' ? 'duo-grid' : '';
     const ratio = key === 'ipad' ? '1280/960'
-      : key === 'watch' ? '5/8'
-        : key === 'mac' ? '16/10' : '499/1080';
+      : key === 'iphone-duo' ? '2853/2007'
+        : key === 'watch' ? '5/8'
+          : key === 'mac' ? '16/10' : '1290/2796';
 
     /* data-alt-it/en: applyLang aggiorna le didascalie senza ridisegnare (e ricaricare) la galleria */
     const thumbs = screenshots.map(s => {
