@@ -3,28 +3,28 @@
     "device": "iPhone",
     "icon": "smartphone",
     "requirement": "iOS 18.0+",
-    "description": "Ottimizzata per tutti gli iPhone compatibili con iOS 18 e successivi.",
-    "description_en": "Optimized for all iPhones compatible with iOS 18 and later."
+    "description": "Ottimizzata per tutti i modelli di iPhone compatibili con iOS 18 o versioni successive.",
+    "description_en": "Optimized for all iPhone models running iOS 18 or later."
   },
   {
     "device": "iPad",
     "icon": "tablet",
     "requirement": "iPadOS 18.0+",
-    "description": "Supporto completo per iPad, inclusi Stage Manager e layout ottimizzato per schermi grandi.",
-    "description_en": "Full iPad support, including Stage Manager and an optimized layout for large screens."
+    "description": "Supporta Stage Manager e offre un’interfaccia ottimizzata per gli schermi più grandi.",
+    "description_en": "Supports Stage Manager and features a layout optimized for larger screens."
   },
   {
     "device": "Apple Watch",
     "icon": "watch",
     "requirement": "watchOS 10.0+",
-    "description": "App nativa per Apple Watch con monitoraggio RAM, grafici CPU e pulizia direttamente dal polso.",
-    "description_en": "Native Apple Watch app with RAM monitoring, CPU charts and cleanup right from your wrist."
+    "description": "Con l’app nativa per Apple Watch puoi monitorare la RAM, consultare i grafici della CPU e liberare memoria direttamente dal polso.",
+    "description_en": "Use the native Apple Watch app to monitor RAM, view CPU charts and free up memory right from your wrist."
   },
   {
     "device": "Mac",
     "icon": "monitor",
     "requirement": "macOS 26.0+",
-    "description": "Compatibile con tutti i Mac tramite Mac Catalyst e macOS Tahoe.",
-    "description_en": "Compatible with all Macs via Mac Catalyst and macOS Tahoe."
+    "description": "Realizzata con Mac Catalyst, l’app è compatibile con tutti i Mac che supportano macOS Tahoe.",
+    "description_en": "Built with Mac Catalyst, the app runs on all Macs that support macOS Tahoe."
   }
 ]

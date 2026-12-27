@@ -8,7 +8,7 @@
   <!-- SEO -->
   <title>Device Monitor²</title>
   <meta name="description"
-    content="Device Monitor² è l'app gratuita per iPhone, iPad, Apple Watch e Mac che ti permette di monitorare in tempo reale RAM, CPU, GPU, BATTERIA, NETWORK, STORAGE e SENSORI. Privacy-first: zero raccolta dati.">
+    content="Monitora RAM, CPU, GPU, batteria, rete, spazio di archiviazione e sensori su iPhone, iPad, Apple Watch e Mac. Device Monitor² è gratuita e non raccoglie dati.">
   <meta name="keywords"
     content="device monitor, ios, iphone, ipad, apple watch, mac, ram, cpu, batteria, network, sensori, app gratuita">
   <meta name="author" content="Fast-Devs Project">
@@ -20,22 +20,22 @@
   <meta property="og:url" content="https://fastdevsproject.com/device-monitor/">
   <meta property="og:title" content="Device Monitor² — Monitora il tuo dispositivo Apple">
   <meta property="og:description"
-    content="L'app gratuita e privacy-first per monitorare RAM, CPU, GPU, BATTERIA, NETWORK e SENSORI su iPhone, iPad, Apple Watch e Mac.">
+    content="Monitora RAM, CPU, GPU, batteria, rete e sensori su iPhone, iPad, Apple Watch e Mac. L’app è gratuita e non raccoglie dati.">
   <meta property="og:image" content="https://fastdevsproject.com/device-monitor/images/icon/app-icon.webp">
   <meta property="og:image:secure_url" content="https://fastdevsproject.com/device-monitor/images/icon/app-icon.webp">
   <meta property="og:image:type" content="image/webp">
   <meta property="og:image:width" content="1024">
   <meta property="og:image:height" content="1024">
-  <meta property="og:image:alt" content="Device Monitor² app icon">
+  <meta property="og:image:alt" content="Icona di Device Monitor²">
   <meta property="og:locale" content="it_IT">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Device Monitor² — Monitora il tuo dispositivo Apple">
   <meta name="twitter:description"
-    content="Gratis, privacy-first. Monitora RAM, CPU, BATTERIA, NETWORK e SENSORI su iPhone, iPad, Apple Watch e Mac.">
+    content="Monitora RAM, CPU, batteria, rete e sensori su iPhone, iPad, Apple Watch e Mac. Gratis e senza raccolta di dati.">
   <meta name="twitter:image" content="https://fastdevsproject.com/device-monitor/images/icon/app-icon.webp">
-  <meta name="twitter:image:alt" content="Device Monitor² app icon">
+  <meta name="twitter:image:alt" content="Icona di Device Monitor²">
   <meta name="twitter:site" content="@FastDevsProject">
 
   <!-- Favicon -->
@@ -55,10 +55,10 @@
   <link rel="dns-prefetch" href="https://cdn.iubenda.com">
 
   <!-- Preload critical content JSON so it loads in parallel with the JS, not after it -->
-  <link rel="preload" as="fetch" type="application/json" href="data/i18n.json?v=20261226224547" crossorigin>
+  <link rel="preload" as="fetch" type="application/json" href="data/i18n.json?v=20261227102822" crossorigin>
 
   <!-- Custom styles -->
-  <link rel="stylesheet" href="css/style.css?v=20261226224547">
+  <link rel="stylesheet" href="css/style.css?v=20261227102822">
 </head>
 
 <body>
@@ -75,16 +75,16 @@
       </a>
 
       <ul class="nav-links" role="list">
-        <li><a href="#features" data-i18n="nav.features">Features</a></li>
-        <li><a href="#kits" data-i18n="nav.kits">Kit Premium</a></li>
+        <li><a href="#features" data-i18n="nav.features">Funzioni</a></li>
+        <li><a href="#kits" data-i18n="nav.kits">Kit premium</a></li>
         <li><a href="#gallery" data-i18n="nav.gallery">Screenshot</a></li>
-        <li><a href="#changelog" data-i18n="nav.changelog">Changelog</a></li>
-        <li><a href="#press" data-i18n="nav.press">Press</a></li>
+        <li><a href="#changelog" data-i18n="nav.changelog">Novità</a></li>
+        <li><a href="#press" data-i18n="nav.press">Stampa</a></li>
         <li><a href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
       </ul>
 
       <a href="#" data-appstore class="nav-cta" target="_blank" rel="noopener" data-i18n-aria="nav.aria.cta"
-        aria-label="Scarica Device Monitor² sull'App Store">
+        aria-label="Scarica Device Monitor² dall’App Store">
         <svg class="nav-cta-apple" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <path fill="currentColor"
             d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
@@ -119,14 +119,11 @@
           <div class="hero-badges-version">
             <div class="hero-badge">
               <span class="hero-badge-dot" aria-hidden="true"></span>
-              <span id="hero-badge-text" data-i18n="hero.badge">Versione iOS <span id="hero-version">…</span>
-                disponibile</span>
+              <span id="hero-badge-text" data-i18n="hero.badge">Disponibile la versione <span id="hero-version">…</span> per iOS</span>
             </div>
             <div class="hero-badge">
               <span class="hero-badge-dot" aria-hidden="true"></span>
-              <span id="hero-badge-mac-text" data-i18n="hero.badge.mac">Versione macOS <span
-                  id="hero-version-mac">…</span>
-                disponibile</span>
+              <span id="hero-badge-mac-text" data-i18n="hero.badge.mac">Disponibile la versione <span id="hero-version-mac">…</span> per macOS</span>
             </div>
           </div>
 
@@ -135,8 +132,8 @@
           </h1>
 
           <p class="hero-subtitle" data-i18n="hero.subtitle">
-            Monitora, comprendi e controlla il tuo dispositivo Apple in modo semplice e veloce.
-            RAM, CPU, GPU, BATTERIA, NETWORK, SENSORI e molto altro — tutto a colpo d'occhio.
+            Tieni d’occhio le prestazioni del tuo dispositivo Apple. Controlla l’utilizzo di RAM, CPU e GPU, lo
+            stato della batteria, il traffico di rete e i dati dei sensori.
           </p>
 
           <!-- Rating -->
@@ -148,7 +145,7 @@
             </svg>
             <span style="font-size:0.9rem;color:var(--text-secondary);">
               <strong id="hero-rating-score" style="color:var(--text-primary);" data-number="4.7">4,7</strong>
-              <span id="hero-rating-text" data-i18n="hero.rating" data-count="44317"> · 45.382 votazioni</span>
+              <span id="hero-rating-text" data-i18n="hero.rating" data-count="44317">· 44.317 valutazioni</span>
             </span>
           </div>
 
@@ -161,7 +158,7 @@
 
           <!-- Chips -->
           <div class="hero-badges" role="group" data-i18n-aria="hero.aria.badges"
-            aria-label="Caratteristiche principali">
+            aria-label="Dispositivi supportati">
             <span class="hero-chip">
               <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                 stroke-linecap="round" stroke-linejoin="round">
@@ -205,7 +202,7 @@
           <div class="hero-screenshot-wrapper">
             <div class="hero-screenshot-frame">
               <a href="#" data-appstore target="_blank" rel="noopener" tabindex="-1" data-i18n-aria="hero.aria.download"
-                aria-label="Scarica Device Monitor² su App Store">
+                aria-label="Scarica Device Monitor² dall’App Store">
                 <img src="images/banner/it/landscape-banner-ad.webp" data-i18n-src="banner"
                   alt="Device Monitor² – banner" width="853" height="480" loading="eager" fetchpriority="high"
                   decoding="async">
@@ -228,14 +225,14 @@
       <div class="stats-row reveal">
         <div class="stat-item">
           <div class="stat-value gradient-text" data-number="4.7">4,7</div>
-          <div class="stat-label" data-i18n="stats.rating.app.store">Media valutazioni</div>
+          <div class="stat-label" data-i18n="stats.rating.app.store">Valutazione media</div>
         </div>
         <div class="stat-item">
-          <div class="stat-value gradient-text" data-number="44317" data-suffix="+">45.382+</div>
+          <div class="stat-value gradient-text" data-number="44317" data-suffix="+">44.317+</div>
           <div class="stat-label" data-i18n="stats.rating">Valutazioni</div>
         </div>
         <div class="stat-item">
-          <div class="stat-value gradient-text" data-number="1010" data-suffix="+">1010+</div>
+          <div class="stat-value gradient-text" data-number="1010" data-suffix="+">1.010+</div>
           <div class="stat-label" data-i18n="stats.reviews">Recensioni</div>
         </div>
         <div class="stat-item">
@@ -257,14 +254,14 @@
   <section class="section" id="features" aria-labelledby="features-heading">
     <div class="container">
       <div class="reveal">
-        <p class="section-label" data-i18n="features.label">Features</p>
+        <p class="section-label" data-i18n="features.label">Funzionalità</p>
         <h2 class="section-title" id="features-heading">
-          <span data-i18n="features.title">Tutto ciò che ti serve</span><br>
-          <span class="gradient-text" data-i18n="features.title.gradient">sempre sotto controllo</span>
+          <span data-i18n="features.title">I dati del tuo dispositivo</span><br>
+          <span class="gradient-text" data-i18n="features.title.gradient">a colpo d’occhio</span>
         </h2>
         <p class="section-subtitle" data-i18n="features.subtitle">
-          Pannelli informativi dedicati, ognuno pensato per darti il massimo controllo sul tuo dispositivo Apple in
-          modo immediato e leggibile.
+          Consulta i pannelli dedicati ai componenti del dispositivo per vedere i dati in tempo reale, i
+          grafici e le specifiche tecniche.
         </p>
       </div>
       <div class="features-grid" id="features-grid" role="list"></div>
@@ -278,13 +275,13 @@
   <section class="section" id="kits" aria-labelledby="kits-heading">
     <div class="container">
       <div class="reveal">
-        <p class="section-label" data-i18n="kits.label">Kit Premium</p>
+        <p class="section-label" data-i18n="kits.label">Kit premium</p>
         <h2 class="section-title" id="kits-heading">
-          <span data-i18n="kits.title">Espandi le funzionalità</span><br>
+          <span data-i18n="kits.title">Aggiungi nuove funzioni</span><br>
           <span class="gradient-text" data-i18n="kits.title.gradient">con un acquisto una tantum</span>
         </h2>
         <p class="section-subtitle" data-i18n="kits.subtitle">
-          L'app è completamente gratuita. I Kit in-app sono opzionali e si acquistano una sola volta, senza abbonamenti.
+          Device Monitor² è gratuita. I kit sono facoltativi e si pagano una volta sola, senza abbonamenti.
         </p>
       </div>
       <div class="kits-grid" id="kits-grid"></div>
@@ -300,15 +297,16 @@
       <div class="reveal">
         <p class="section-label" data-i18n="gallery.label">Screenshot</p>
         <h2 class="section-title" id="gallery-heading">
-          <span data-i18n="gallery.title">Vedi l'app</span><br>
+          <span data-i18n="gallery.title">Guarda l’app</span><br>
           <span class="gradient-text" data-i18n="gallery.title.gradient">in azione</span>
         </h2>
         <p class="section-subtitle" data-i18n="gallery.subtitle">
-          Sfoglia gli screenshot su iPhone, iPad, Mac e Apple Watch. Tocca un'immagine per ingrandirla.
+          Sfoglia gli screenshot di Device Monitor² per iPhone, iPad, Apple Watch e Mac. Tocca un’immagine per
+          ingrandirla.
         </p>
       </div>
       <div id="gallery-tabs" class="gallery-tabs reveal reveal-delay-1" role="tablist"
-        data-i18n-aria="gallery.aria.tabs" aria-label="Galleria screenshot per dispositivo"></div>
+        data-i18n-aria="gallery.aria.tabs" aria-label="Galleria di screenshot per dispositivo"></div>
       <div id="gallery-container" class="reveal reveal-delay-2"></div>
     </div>
   </section>
@@ -322,11 +320,12 @@
       <div class="reveal">
         <p class="section-label" data-i18n="compat.label">Compatibilità</p>
         <h2 class="section-title" id="compat-heading">
-          <span data-i18n="compat.title">Tutto l'ecosistema</span><br>
-          <span class="gradient-text" data-i18n="compat.title.gradient">Apple, coperto</span>
+          <span data-i18n="compat.title">Un’app per tutto</span><br>
+          <span class="gradient-text" data-i18n="compat.title.gradient">l’ecosistema Apple</span>
         </h2>
         <p class="section-subtitle" data-i18n="compat.subtitle">
-          Un'app, quattro piattaforme. Da iPhone ad Apple Watch, Device Monitor² funziona su tutto l'ecosistema Apple.
+          Scopri quale versione del sistema operativo ti serve per usare Device Monitor² su iPhone, iPad, Apple
+          Watch e Mac.
         </p>
       </div>
       <div class="compat-grid" id="compat-grid"></div>
@@ -340,13 +339,13 @@
   <section class="section" id="changelog" aria-labelledby="changelog-heading">
     <div class="container">
       <div class="reveal">
-        <p class="section-label" data-i18n="changelog.label">Changelog</p>
+        <p class="section-label" data-i18n="changelog.label">Novità</p>
         <h2 class="section-title" id="changelog-heading">
           <span data-i18n="changelog.title">Sempre aggiornata,</span><br>
           <span class="gradient-text" data-i18n="changelog.title.gradient">sempre migliore</span>
         </h2>
         <p class="section-subtitle" data-i18n="changelog.subtitle">
-          Le ultime versioni rilasciate, con tutte le novità e i miglioramenti.
+          Scopri le novità e i miglioramenti di ogni versione.
         </p>
       </div>
       <div class="changelog-list" id="changelog-list"></div>
@@ -360,13 +359,13 @@
   <section class="section" id="press" aria-labelledby="press-heading">
     <div class="container">
       <div class="reveal">
-        <p class="section-label" data-i18n="press.label">Press</p>
+        <p class="section-label" data-i18n="press.label">Stampa</p>
         <h2 class="section-title" id="press-heading">
           <span data-i18n="press.title">Device Monitor²</span><br>
           <span class="gradient-text" data-i18n="press.title.gradient">nel mondo</span>
         </h2>
         <p class="section-subtitle" data-i18n="press.subtitle">
-          Articoli, recensioni e video da creator e pubblicazioni di tutto il mondo.
+          Articoli, recensioni e video su Device Monitor² da tutto il mondo.
         </p>
       </div>
       <div class="press-grid" id="press-grid"></div>
@@ -390,17 +389,16 @@
         </div>
 
         <div>
-          <p class="section-label reveal" style="color:var(--accent-green);" data-i18n="privacy.label">Privacy-first</p>
+          <p class="section-label reveal" style="color:var(--accent-green);" data-i18n="privacy.label">La privacy prima di tutto</p>
           <h2 class="privacy-title reveal reveal-delay-1" id="privacy-heading">
-            <span data-i18n="privacy.title">Zero dati raccolti.</span><br>
+            <span data-i18n="privacy.title">Nessun dato raccolto.</span><br>
             <span
               style="background:linear-gradient(135deg,#10B981,#06B6D4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;"
-              data-i18n="privacy.title.gradient">Davvero zero.</span>
+              data-i18n="privacy.title.gradient">Nemmeno uno.</span>
           </h2>
           <blockquote class="privacy-quote reveal reveal-delay-2" data-i18n="privacy.quote">
-            Device Monitor² è progettata con la privacy al centro. L'app non raccoglie dati personali,
-            né dati non personali. Nessun analytics, nessun tracciamento, nessuna telemetria nascosta.
-            Tutte le informazioni che vedi rimangono esclusivamente sul tuo dispositivo.
+            Device Monitor² non raccoglie dati di alcun tipo. L’app non usa strumenti di analisi, sistemi di
+            tracciamento o telemetria nascosta. Tutte le informazioni che visualizzi restano sul tuo dispositivo.
           </blockquote>
           <div class="privacy-chips reveal reveal-delay-3">
             <span class="privacy-chip">
@@ -415,7 +413,7 @@
                 stroke-linejoin="round">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
-              <span data-i18n="privacy.chip.linked">Nessun collegamento all'utente</span>
+              <span data-i18n="privacy.chip.linked">Nessun dato collegato alla tua identità</span>
             </span>
             <span class="privacy-chip">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -429,7 +427,7 @@
                 stroke-linejoin="round">
                 <polyline points="20 6 9 17 4 12" />
               </svg>
-              <span data-i18n="privacy.chip.server">Nessun server che raccoglie i dati</span>
+              <span data-i18n="privacy.chip.server">Nessuna raccolta di dati sui server</span>
             </span>
             <span class="privacy-chip">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -468,18 +466,18 @@
 
         <p style="color:var(--text-secondary);margin-bottom:2rem;font-size:1.05rem;line-height:1.7;"
           data-i18n="cta.body">
-          Gratis, senza abbonamenti, senza raccolta dati.
-          Disponibile su App Store per iPhone, iPad, Apple Watch e Mac.
+          L’app è gratuita, non richiede abbonamenti e non raccoglie dati. È disponibile sull’App Store per
+          iPhone, iPad, Apple Watch e Mac.
         </p>
 
         <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:.75rem;">
           <a href="#" data-appstore class="btn-primary" target="_blank" rel="noopener"
-            data-i18n-aria="footer.aria.appstore" aria-label="Scarica Device Monitor² su App Store">
+            data-i18n-aria="footer.aria.appstore" aria-label="Scarica Device Monitor² dall’App Store">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true">
               <path
                 d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
             </svg>
-            <span data-i18n="cta.download">Scarica su App Store</span>
+            <span data-i18n="cta.download">Scarica dall’App Store</span>
           </a>
           <a href="#features" class="btn-secondary">
             <span data-i18n="cta.discover">Scopri di più</span>
@@ -503,17 +501,15 @@
             <span>Device Monitor²</span>
           </div>
           <p class="footer-desc" data-i18n="footer.desc">
-            L'app unica nel suo genere, che ti consente di avere tutte le informazioni sul tuo dispositivo a portata di
-            mano, in modo semplice e veloce.
+            Consulta le specifiche del tuo dispositivo e controllane le prestazioni in tempo reale.
           </p>
         </div>
 
-        <nav class="footer-links" data-i18n-aria="footer.aria.links" aria-label="Link footer">
+        <nav class="footer-links" data-i18n-aria="footer.aria.links" aria-label="Link a piè di pagina">
           <a href="../">Fast-Devs Project</a>
           <a href="#" data-support data-i18n="footer.support">Supporto</a>
           <a href="https://www.iubenda.com/privacy-policy/45979425"
-            class="iubenda-black iubenda-noiframe iubenda-embed iub-legal-only" title="Privacy Policy">Privacy
-            Policy</a>
+            class="iubenda-black iubenda-noiframe iubenda-embed iub-legal-only" data-i18n="footer.privacy">Informativa sulla privacy</a>
         </nav>
       </div>
 
@@ -547,7 +543,7 @@
      LIGHTBOX
 ══════════════════════════════════════════════════ -->
   <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" data-i18n-aria="lightbox.aria"
-    aria-label="Visualizzatore immagini">
+    aria-label="Visualizzatore di immagini">
     <button class="lightbox-close" data-i18n-aria="lightbox.close" aria-label="Chiudi">✕</button>
     <button class="lightbox-prev" data-i18n-aria="lightbox.prev" aria-label="Immagine precedente">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
@@ -567,8 +563,8 @@
 
 
   <!-- Scripts -->
-  <script src="js/icons.js?v=20261226224547" defer></script>
-  <script src="js/app.js?v=20261226224547" defer></script>
+  <script src="js/icons.js?v=20261227102822" defer></script>
+  <script src="js/app.js?v=20261227102822" defer></script>
   <script
     type="text/javascript">(function (w, d) { var loader = function () { var s = d.createElement("script"), tag = d.getElementsByTagName("script")[0]; s.src = "https://cdn.iubenda.com/iubenda.js"; tag.parentNode.insertBefore(s, tag); }; var defer = function () { if ("requestIdleCallback" in w) { w.requestIdleCallback(loader, { timeout: 5000 }); } else { w.setTimeout(loader, 3500); } }; if (w.addEventListener) { w.addEventListener("load", defer, false); } else if (w.attachEvent) { w.attachEvent("onload", defer); } else { w.onload = defer; } })(window, document);</script>
 

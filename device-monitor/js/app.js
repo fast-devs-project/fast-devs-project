@@ -159,7 +159,7 @@ async function renderKits() {
            style="--kit-gradient:${grad}">
         <div class="kit-header">
           <div class="kit-icon-img-wrap">
-            <img src="${k.image}" alt="${k.name} icon" class="kit-icon-img" width="56" height="56" loading="lazy" decoding="async">
+            <img src="${k.image}" alt="" class="kit-icon-img" width="56" height="56" loading="lazy" decoding="async">
           </div>
           <div style="text-align:right; flex:1">
             <div class="kit-price">${k.price}</div>
@@ -271,12 +271,12 @@ async function renderGallery() {
     iphone: {
       id: 'vimeo-preview-iphone',
       vimeoId: '1203173167',
-      title: 'Device Monitor² 26.6.0 preview (iPhone 17 Pro Max)',
+      titleKey: 'gallery.video.iphone',
     },
     ipad: {
       id: 'vimeo-preview-ipad',
       vimeoId: '1202907030',
-      title: 'Device Monitor² – Video preview (iPad)',
+      titleKey: 'gallery.video.ipad',
     },
   };
 
@@ -318,7 +318,7 @@ async function renderGallery() {
                   data-lazy-src="https://player.vimeo.com/video/${video.vimeoId}?badge=0&autopause=0&player_id=${video.id}&app_id=58479&loop=1&muted=1"
                   allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
                   referrerpolicy="strict-origin-when-cross-origin"
-                  title="${video.title}"
+                  data-i18n-title="${video.titleKey}" title="${t(video.titleKey)}"
                   loading="lazy"></iframe>
         </div>
       </div>` : '';
@@ -700,6 +700,10 @@ function applyLang(lang, rerenderDynamic = true) {
     const key = el.dataset.i18nAria;
     const val = strings[key];
     if (val) el.setAttribute('aria-label', val);
+  });
+
+  document.querySelectorAll('[data-i18n-title]').forEach(el => {
+    el.title = t(el.dataset.i18nTitle);
   });
 
   /* Swap immagini localizzate (banner, badge) */

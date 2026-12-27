@@ -29,36 +29,36 @@
     "date": "14/10/2026",
     "badge": "major",
     "highlights": [
-      "Possibilità di visualizzare i principali dati del proprio device sull'app per Mac o browser web",
-      "Aggiunto il supporto ad iOS 27 e il supporto preliminare all’iPhone Duo",
+      "Ora puoi consultare i dati principali del dispositivo nell’app per Mac o in un browser web",
+      "Aggiunto il supporto per iOS 27 e il supporto preliminare per iPhone Duo",
       "Su iPad e iPhone Duo, i pannelli si dispongono automaticamente su un massimo di tre colonne, in base allo spazio disponibile",
-      "Pulizia RAM coordinata tra app, widget, Comandi Rapidi e Centro di Controllo, con avanzamento visibile e possibilità di interrompere l’operazione",
-      "Nuovi sistemi di misurazione metrici, statunitensi e britannici",
-      "Grafici CPU, RAM e STORAGE riprogettati per adattarsi meglio a ogni schermo",
-      "Report Kit rinnovato, con una presentazione più chiara e informazioni hardware più complete",
+      "La pulizia della RAM è coordinata tra app, widget, Comandi rapidi e Centro di Controllo. Puoi seguirne l’avanzamento e interromperla in qualsiasi momento",
+      "Ora puoi scegliere tra il sistema metrico, quello statunitense e quello britannico",
+      "Grafici di CPU, RAM e spazio di archiviazione riprogettati per adattarsi a ogni schermo",
+      "Report Kit rinnovato con un’impaginazione più chiara e informazioni più complete sull’hardware",
       "Nuove dimensioni e nuovi layout per i widget",
-      "Fasce orarie configurabili per le notifiche relative a RAM e temperatura",
+      "Fasce orarie configurabili per le notifiche sull’utilizzo della RAM e sulla temperatura del dispositivo",
       "Nuovo test del touchscreen basato su una griglia interattiva",
-      "Strumenti di rete migliorati per Speed Test, Ping, Traceroute e ricerca DNS, con risultati più chiari e un nuovo tachimetro",
-      "Aggiunto il nuovo test LiDAR dentro il “Test Kit”",
-      "Supporto all’impostazione di sistema “Movimento ridotto”",
-      "Nuova esperienza introduttiva, miglioramenti per Apple Watch e numerose correzioni di stabilità, localizzazione e interfaccia"
+      "Migliorati il test di velocità, il ping, il traceroute e la ricerca DNS. I risultati sono più chiari e il test di velocità ha un nuovo tachimetro",
+      "Aggiunto un test LiDAR al Test Kit",
+      "Aggiunto il supporto per l’impostazione di sistema “Riduci movimento”",
+      "Rinnovata l’introduzione all’app e migliorato il supporto per Apple Watch. Numerose correzioni di problemi relativi alla stabilità, alle traduzioni e all’interfaccia"
     ],
     "highlights_en": [
-      "Ability to view key data from your device on the Mac app or in a web browser",
+      "You can now view key device data in the Mac app or in a web browser",
       "Added support for iOS 27 and preliminary support for the iPhone Duo",
-      "On iPad and iPhone Duo, panels automatically arrange into up to three columns, depending on the available space",
-      "Coordinated RAM cleaning across the app, widgets, Shortcuts, and Control Center, with visible progress and the ability to stop an active operation",
-      "New Metric, US, and UK measurement systems",
-      "Redesigned CPU, RAM, and STORAGE charts that adapt better to every screen",
-      "A redesigned Report Kit with a clearer presentation and more complete hardware information",
+      "On iPad and iPhone Duo, panels automatically fit into one, two or three columns depending on the available space",
+      "RAM cleanup is coordinated across the app, widgets, Shortcuts and Control Center. You can track progress and stop the process at any time",
+      "You can now choose between metric, US and UK units",
+      "Redesigned CPU, RAM and storage charts to fit different screen sizes",
+      "Redesigned Report Kit with a clearer layout and more detailed hardware information",
       "New widget sizes and layouts",
-      "Configurable delivery times for RAM and temperature notifications",
+      "Custom schedules for RAM usage and device temperature alerts",
       "A new interactive grid-based touchscreen test",
-      "Improved network tools for Speed Test, Ping, Traceroute, and DNS Lookup, with clearer results and a new speedometer",
-      "New LiDAR test inside the “Test Kit”",
-      "Support for the system Reduce Motion setting",
-      "A refreshed onboarding experience, Apple Watch improvements, and numerous stability, localization, and interface fixes"
+      "Improved speed tests, ping, traceroute and DNS lookups with clearer results and a new speedometer for speed tests",
+      "Added a LiDAR test to the Test Kit",
+      "Added support for the Reduce Motion system setting",
+      "Updated the introduction to the app, improved Apple Watch support and fixed several issues with stability, translations and the interface"
     ]
   },
   {
@@ -68,24 +68,24 @@
     "badge": "major",
     "highlights": [
       "Aggiunto il supporto a macOS 27 Golden Gate",
-      "Nuova dashboard integrata per consultare i dati di un iPhone o iPad sulla stessa rete, con rilevamento automatico del dispositivo",
+      "La nuova dashboard rileva automaticamente un iPhone o un iPad sulla stessa rete e permette di consultarne i dati",
       "I pannelli si dispongono automaticamente su un massimo di tre colonne, in base allo spazio disponibile",
-      "Nuovi strumenti di rete: Speed Test, Ping, Traceroute e ricerca DNS, con risultati più chiari",
+      "Nuovi strumenti di rete per test di velocità, ping, traceroute e ricerca DNS, con risultati più chiari",
       "Scelta delle unità metriche, statunitensi o britanniche per temperatura, distanza, altitudine e pressione",
-      "Grafici CPU, RAM e archiviazione riprogettati e report hardware più completi",
+      "Grafici di CPU, RAM e spazio di archiviazione riprogettati e report più completi sull’hardware",
       "L’app rimane aperta in background quando chiudi la finestra, pronta quando ne hai bisogno",
-      "Animazioni aggiornate per rispettare l’impostazione di sistema Movimento ridotto, insieme a correzioni e miglioramenti generali",
+      "Le animazioni ora rispettano l’impostazione “Riduci movimento”. Altre correzioni e miglioramenti generali",
       "Correzioni di bug minori e miglioramenti delle prestazioni"
     ],
     "highlights_en": [
       "Added support for macOS 27 Golden Gate",
-      "A new built-in dashboard lets you view data from an iPhone or iPad on the same network, with automatic device discovery",
-      "Panels automatically arrange into up to three columns, depending on the available space",
-      "New network tools: Speed Test, Ping, Traceroute, and DNS lookup, with clearer results",
-      "Choose Metric, US, or UK units for temperature, distance, altitude, and pressure",
+      "The new dashboard lets you view data from an iPhone or iPad on the same network and detects the device automatically",
+      "Panels automatically fit into one, two or three columns depending on the available space",
+      "New network tools with clearer results for speed tests, ping, traceroute and DNS lookups",
+      "Choose metric, US or UK units for temperature, distance, altitude and pressure",
       "Redesigned CPU, RAM, and storage charts, plus more complete hardware reports",
       "The app stays open in the background when you close its window, ready when you need it",
-      "Animations now respect the system Reduce Motion setting, alongside general fixes and improvements",
+      "Updated animations to respect the Reduce Motion setting and made other fixes and improvements",
       "Minor bug fixes and performance improvements"
     ]
   },
@@ -95,17 +95,17 @@
     "date": "11/07/2026",
     "badge": null,
     "highlights": [
-      "Aggiunta la legenda dei core nel PiP della CPU",
-      "Aggiunto il nuovo test “Colori intermittenti” per il display all’interno del Test Kit",
-      "Aggiunta la possibilità di scegliere l’unità di misura dalle impostazioni dell’app",
-      "Aggiunto un nuovo pulsante che fornisce una spiegazione dettagliata di ogni campo presente nelle pagine di dettaglio",
+      "Aggiunta una legenda per i core della CPU nella finestra Picture in Picture",
+      "Aggiunto al Test Kit il test del display “Colori intermittenti”",
+      "Ora puoi scegliere le unità di misura nelle impostazioni dell’app",
+      "Un nuovo pulsante spiega il significato di ogni campo nelle schermate di dettaglio",
       "Correzioni di bug minori e miglioramenti delle prestazioni"
     ],
     "highlights_en": [
-      "Added a CPU PiP core legend",
-      "Added the new “Flashing Colors” display test to the Test Kit",
-      "Added the option to choose your preferred measurement units in the app settings",
-      "Added a new button that provides a detailed explanation of every field on the detail pages",
+      "Added a legend for CPU cores in the Picture in Picture window",
+      "Added the “Flashing Colors” display test to the Test Kit",
+      "You can now choose measurement units in the app settings",
+      "A new button explains each field on the detail screens",
       "Minor bug fixes and performance improvements"
     ]
   },
@@ -139,15 +139,15 @@
     "date": "03/07/2026",
     "badge": null,
     "highlights": [
-      "Aggiunta la legenda dei core nel PiP della CPU",
-      "Aggiunta la possibilità di scegliere l’unità di misura dalle impostazioni dell’app",
-      "Aggiunto un nuovo pulsante che fornisce una spiegazione dettagliata di ogni campo presente nelle pagine di dettaglio",
+      "Aggiunta una legenda per i core della CPU nella finestra Picture in Picture",
+      "Ora puoi scegliere le unità di misura nelle impostazioni dell’app",
+      "Un nuovo pulsante spiega il significato di ogni campo nelle schermate di dettaglio",
       "Correzioni di bug minori e miglioramenti delle prestazioni"
     ],
     "highlights_en": [
-      "Added a CPU PiP core legend",
-      "Added the option to choose your preferred measurement units in the app settings",
-      "Added a new button that provides a detailed explanation of every field on the detail pages",
+      "Added a legend for CPU cores in the Picture in Picture window",
+      "You can now choose measurement units in the app settings",
+      "A new button explains each field on the detail screens",
       "Minor bug fixes and performance improvements"
     ]
   },
@@ -156,18 +156,18 @@
     "date": "23/06/2026",
     "badge": null,
     "highlights": [
-      "Nuove informazioni nelle sezioni DEVICE, RAM, STORAGE, CPU, GPU, BATTERIA, DISPLAY e CAMERA",
-      "Alcune nuove informazioni disponibili anche su Apple Watch, dove supportate",
+      "Nuove informazioni nelle sezioni Dispositivo, RAM, Archiviazione, CPU, GPU, Batteria, Display e Fotocamera",
+      "Alcuni dei nuovi dati sono disponibili anche sui modelli di Apple Watch compatibili",
       "Report PDF aggiornato con le nuove informazioni",
-      "Aggiunto il supporto alla lingua vietnamita",
-      "Migliorate localizzazioni, interfaccia e stabilità generale"
+      "Aggiunto il supporto per il vietnamita",
+      "Migliorate le traduzioni, l’interfaccia e la stabilità generale"
     ],
     "highlights_en": [
-      "New information in the DEVICE, RAM, STORAGE, CPU, GPU, BATTERY, DISPLAY and CAMERA sections",
-      "Some new information is also available on Apple Watch where supported",
+      "New information in the Device, RAM, Storage, CPU, GPU, Battery, Display and Camera sections",
+      "Some of the new data is also available on supported Apple Watch models",
       "Updated PDF report with the new information",
-      "Added support for the Vietnamese language",
-      "Improved localizations, interface and overall stability"
+      "Added support for Vietnamese",
+      "Improved translations, the interface and overall stability"
     ],
     "platform": "ios"
   },
@@ -177,24 +177,24 @@
     "date": "20/06/2026",
     "badge": "major",
     "highlights": [
-      "Sezioni RAM, CPU e STORAGE migliorate con dati più ricchi e utili",
-      "Nuove sezioni DEVICE, GPU e DISPLAY pensate per Mac",
-      "Sezione BATTERIA ampliata con dettagli su alimentazione e accessori collegati",
-      "Pannello FOTOCAMERA ampliato con dettagli tecnici e supporto alle fotocamere esterne",
-      "Nuovo mini widget DEVICE per Mac",
-      "Compatibilità macOS migliorata e fix per problemi di avvio",
+      "Dati più dettagliati nelle sezioni RAM, CPU e Archiviazione",
+      "Nuove sezioni Dispositivo, GPU e Display per Mac",
+      "Aggiunti dettagli sull’alimentazione e sugli accessori collegati nella sezione Batteria",
+      "Aggiunti dettagli tecnici e supporto per le fotocamere esterne al pannello Fotocamera",
+      "Nuovo mini widget Dispositivo per Mac",
+      "Migliorata la compatibilità con macOS e risolti alcuni problemi di avvio",
       "Report PDF aggiornato con le nuove informazioni dei pannelli",
-      "Fix link supporto, localizzazioni, interfaccia e stabilità generale"
+      "Corretti i link di supporto e migliorate le traduzioni, l’interfaccia e la stabilità generale"
     ],
     "highlights_en": [
-      "Improved RAM, CPU and STORAGE sections with richer, more useful data",
-      "New DEVICE, GPU and DISPLAY sections designed for Mac",
-      "Expanded BATTERY section with details about power supply and connected accessories",
-      "Expanded CAMERA panel with technical details and support for external cameras",
-      "New DEVICE mini widget for Mac",
-      "Improved macOS compatibility and fixes for launch issues",
+      "More detailed data in the RAM, CPU and Storage sections",
+      "New Device, GPU and Display sections for Mac",
+      "Added power supply and connected accessory details to the Battery section",
+      "Added technical details and support for external cameras to the Camera panel",
+      "New Device mini widget for Mac",
+      "Improved macOS compatibility and fixed launch issues",
       "Updated PDF report with the new panel information",
-      "Support link fixes, localization updates, interface improvements and overall stability"
+      "Fixed support links and improved translations, the interface and overall stability"
     ]
   },
   {
@@ -202,17 +202,17 @@
     "date": "10/06/2026",
     "badge": null,
     "highlights": [
-      "Nuovo PiP Kit: RAM, CPU e NETWORK in Picture in Picture ovunque desideri",
-      "Sezione NETWORK migliorata con nuove informazioni dettagliate su iOS e watchOS",
+      "Con il nuovo PiP Kit puoi monitorare RAM, CPU e rete in modalità Picture in Picture",
+      "Nuovi dettagli nella sezione Rete su iOS e watchOS",
       "Icone alternative rinnovate in stile iOS 26",
-      "Nuovo test Shake nel Test Kit per il sensore di movimento",
-      "Ottimizzazioni generali, bug fix e miglioramenti grafici"
+      "Aggiunto al Test Kit il test “Shake” per il sensore di movimento",
+      "Ottimizzazioni generali, correzioni di bug e miglioramenti grafici"
     ],
     "highlights_en": [
-      "New PiP Kit: RAM, CPU and NETWORK in Picture in Picture wherever you want",
-      "Improved NETWORK section with new detailed information on iOS and watchOS",
-      "Redesigned alternative icons in iOS 26 style",
-      "New Shake test in Test Kit for the motion sensor",
+      "The new PiP Kit lets you monitor RAM, CPU usage and network activity in Picture in Picture",
+      "More details in the Network section on iOS and watchOS",
+      "Redesigned alternative icons to match the look of iOS 26",
+      "Added a “Shake” test for the motion sensor to the Test Kit",
       "General optimizations, bug fixes and visual improvements"
     ],
     "platform": "ios"
@@ -234,18 +234,18 @@
     "date": "04/11/2025",
     "badge": null,
     "highlights": [
-      "Nuovo widget Home Screen per la sezione Device",
-      "Grafici CPU sull'Apple Watch",
-      "Export Report Kit in CSV, XLSX e RTF (oltre al PDF)",
-      "Badge post-acquisto in-app",
-      "Fix magnetometro e calcolo CPU"
+      "Nuovo widget per la sezione Dispositivo nella schermata Home",
+      "Grafici della CPU su Apple Watch",
+      "Ora il Report Kit esporta anche in formato CSV, XLSX e RTF, oltre che in PDF",
+      "Nuovo badge dopo un acquisto in-app",
+      "Risolti problemi con il magnetometro e il calcolo dell’utilizzo della CPU"
     ],
     "highlights_en": [
       "New Home Screen widget for the Device section",
       "CPU charts on Apple Watch",
-      "Report Kit export in CSV, XLSX and RTF (in addition to PDF)",
-      "Post-purchase in-app badge",
-      "Fix magnetometer and CPU calculation"
+      "Report Kit now supports CSV, XLSX and RTF exports in addition to PDF",
+      "A new badge appears after an in-app purchase",
+      "Fixed issues with the magnetometer and CPU usage calculations"
     ],
     "platform": "ios"
   },
@@ -256,23 +256,23 @@
     "highlights": [
       "Design rinnovato in stile iOS 26",
       "Compatibilità con i nuovi iPhone e Apple Watch",
-      "Icona app aggiornata",
-      "Shortcuts su iPadOS 26",
-      "Pulizia RAM tramite Shortcuts senza aprire l'app",
+      "Aggiornata l’icona dell’app",
+      "Comandi rapidi su iPadOS 26",
+      "Pulizia della RAM con Comandi rapidi senza aprire l’app",
       "Centro di Controllo su Apple Watch",
-      "Shortcuts su Apple Watch",
-      "Stage Manager migliorato",
+      "Comandi rapidi su Apple Watch",
+      "Migliorato il supporto per Stage Manager",
       "Grafici SwiftUI nativi"
     ],
     "highlights_en": [
-      "Redesigned interface in iOS 26 style",
+      "Redesigned the interface to match the look of iOS 26",
       "Compatibility with new iPhone and Apple Watch models",
       "Updated app icon",
       "Shortcuts on iPadOS 26",
-      "RAM cleanup via Shortcuts without opening the app",
+      "Free up RAM using Shortcuts without opening the app",
       "Control Center on Apple Watch",
       "Shortcuts on Apple Watch",
-      "Improved Stage Manager",
+      "Improved support for Stage Manager",
       "Native SwiftUI charts"
     ],
     "platform": "ios"
@@ -282,11 +282,11 @@
     "date": "28/05/2025",
     "badge": null,
     "highlights": [
-      "Apertura report Analytics dall'app File",
-      "Minor fix"
+      "Ora puoi aprire i report di analisi dall’app File",
+      "Correzione minore"
     ],
     "highlights_en": [
-      "Open Analytics reports from the Files app",
+      "You can now open analytics reports from the Files app",
       "Minor fix"
     ],
     "platform": "ios"
@@ -296,13 +296,13 @@
     "date": "26/05/2025",
     "badge": null,
     "highlights": [
-      "Lettura file Analytics iOS",
-      "Fix AirPlay",
-      "Minor fix"
+      "Lettura dei file di analisi di iOS",
+      "Risolto un problema con AirPlay",
+      "Correzione minore"
     ],
     "highlights_en": [
-      "iOS Analytics file reading",
-      "Fix AirPlay",
+      "Added support for reading iOS analytics files",
+      "Fixed an issue with AirPlay",
       "Minor fix"
     ],
     "platform": "ios"
@@ -312,14 +312,14 @@
     "date": "24/03/2025",
     "badge": null,
     "highlights": [
-      "Supporto iPhone 16e, iPad A16, iPad Air M3",
-      "Fix Network Scanner",
-      "Rimosso suono in background"
+      "Aggiunto il supporto per iPhone 16e, iPad (A16) e iPad Air con chip M3",
+      "Risolto un problema con lo scanner di rete",
+      "Rimosso il suono in sottofondo"
     ],
     "highlights_en": [
-      "Support for iPhone 16e, iPad A16, iPad Air M3",
-      "Fix Network Scanner",
-      "Removed background sound"
+      "Added support for iPhone 16e, iPad (A16) and iPad Air with the M3 chip",
+      "Fixed an issue with the network scanner",
+      "Removed the background sound"
     ],
     "platform": "ios"
   },
@@ -328,15 +328,15 @@
     "date": "07/01/2025",
     "badge": null,
     "highlights": [
-      "Pulizia automatica RAM",
-      "Miglioramenti Comandi Rapidi",
-      "Supporto iPad Mini A17 Pro",
-      "Colori dinamici widget Apple Watch"
+      "Pulizia automatica della RAM",
+      "Migliorata l’integrazione con Comandi rapidi",
+      "Supporto per iPad mini con chip A17 Pro",
+      "Colori dinamici per i widget di Apple Watch"
     ],
     "highlights_en": [
       "Automatic RAM cleanup",
-      "Shortcuts improvements",
-      "Support for iPad Mini A17 Pro",
+      "Improved integration with Shortcuts",
+      "Support for iPad mini with the A17 Pro chip",
       "Dynamic colors for Apple Watch widgets"
     ],
     "platform": "ios"
@@ -346,14 +346,14 @@
     "date": "17/12/2024",
     "badge": null,
     "highlights": [
-      "Chiusura automatica pagina acquisti dopo PRO Kit",
-      "Fix export PDF",
-      "Fix Vision Pro"
+      "La schermata degli acquisti si chiude automaticamente dopo l’acquisto del PRO Kit",
+      "Risolto un problema con l’esportazione in PDF",
+      "Risolto un problema su Apple Vision Pro"
     ],
     "highlights_en": [
-      "Automatic closing of the purchase page after PRO Kit",
-      "Fix PDF export",
-      "Fix Vision Pro"
+      "The purchase screen now closes automatically after you buy the PRO Kit",
+      "Fixed an issue with PDF exports",
+      "Fixed an issue on Apple Vision Pro"
     ],
     "platform": "ios"
   },
@@ -363,17 +363,17 @@
     "badge": null,
     "highlights": [
       "Pannello GPU (richiede iOS 17+)",
-      "Pannello Storage dettagliato",
+      "Pannello Archiviazione con informazioni dettagliate",
       "Nuove icone alternative",
-      "Live Activity RAM con TipView",
-      "Grafici widget large/extra-large"
+      "Attività in tempo reale per la RAM con TipView",
+      "Grafici nei widget grandi ed extra large"
     ],
     "highlights_en": [
       "GPU panel (requires iOS 17+)",
       "Detailed Storage panel",
       "New alternative icons",
-      "RAM Live Activity with TipView",
-      "Large/extra-large widget charts"
+      "Live Activity for RAM usage with TipView",
+      "Charts in large and extra-large widgets"
     ],
     "platform": "ios"
   },
@@ -382,7 +382,7 @@
     "date": "03/10/2024",
     "badge": "fix",
     "highlights": [
-      "Due bug fix minori"
+      "Corretti due bug minori"
     ],
     "highlights_en": [
       "Two minor bug fixes"
@@ -394,18 +394,18 @@
     "date": "01/10/2024",
     "badge": "major",
     "highlights": [
-      "Supporto iPhone 16",
-      "Live Activity RAM (aggiornamento ogni 10 secondi)",
-      "Controlli Centro di Controllo iOS 18",
-      "Icona light/dark/tinted iOS 18",
-      "Informazioni Memory Pressure"
+      "Supporto per iPhone 16",
+      "Attività in tempo reale per la RAM con aggiornamenti ogni 10 secondi",
+      "Nuovi comandi nel Centro di Controllo di iOS 18",
+      "Varianti chiara, scura e con tinta dell’icona dell’app per iOS 18",
+      "Informazioni sulla pressione della memoria"
     ],
     "highlights_en": [
       "Support for iPhone 16",
-      "RAM Live Activity (updates every 10 seconds)",
-      "iOS 18 Control Center controls",
-      "iOS 18 light/dark/tinted icon",
-      "Memory Pressure information"
+      "Live Activity for RAM usage with updates every 10 seconds",
+      "New controls in Control Center for iOS 18",
+      "Light, dark and tinted app icons for iOS 18",
+      "Memory pressure information"
     ],
     "platform": "ios"
   },
@@ -414,16 +414,16 @@
     "date": "02/06/2024",
     "badge": null,
     "highlights": [
-      "Test altoparlanti e microfoni",
-      "Info build OS",
-      "Tipo rete cellulare (5G/4G)",
-      "Migliorato Bluetooth"
+      "Test degli altoparlanti e dei microfoni",
+      "Informazioni sulla build del sistema operativo",
+      "Tipo di rete cellulare (5G o 4G)",
+      "Migliorato il supporto per il Bluetooth"
     ],
     "highlights_en": [
       "Speaker and microphone test",
-      "OS build info",
-      "Cellular network type (5G/4G)",
-      "Improved Bluetooth"
+      "Operating system build information",
+      "Cellular network type (5G or 4G)",
+      "Improved Bluetooth support"
     ],
     "platform": "ios"
   },
@@ -432,12 +432,12 @@
     "date": "21/05/2024",
     "badge": null,
     "highlights": [
-      "Test volume e JavaScript (Mac)",
-      "Fix widget iOS 16"
+      "Test del volume e di JavaScript su Mac",
+      "Risolto un problema con il widget su iOS 16"
     ],
     "highlights_en": [
-      "Volume and JavaScript test (Mac)",
-      "Fix iOS 16 widget"
+      "Volume and JavaScript tests on Mac",
+      "Fixed a widget issue on iOS 16"
     ],
     "platform": "ios"
   },
@@ -446,12 +446,12 @@
     "date": "02/05/2024",
     "badge": null,
     "highlights": [
-      "Personalizzazione quick actions icona",
-      "UI widget migliorata"
+      "Personalizzazione delle azioni rapide dell’icona dell’app",
+      "Migliorata l’interfaccia dei widget"
     ],
     "highlights_en": [
-      "Icon quick actions customization",
-      "Improved widget UI"
+      "Customizable quick actions for the app icon",
+      "Improved the widget interface"
     ],
     "platform": "ios"
   },
@@ -460,12 +460,12 @@
     "date": "06/04/2024",
     "badge": null,
     "highlights": [
-      "Info scala di rendering display",
-      "Fix Bluetooth"
+      "Informazioni sulla scala di rendering del display",
+      "Risolto un problema con il Bluetooth"
     ],
     "highlights_en": [
-      "Display rendering scale info",
-      "Fix Bluetooth"
+      "Display rendering scale information",
+      "Fixed a Bluetooth issue"
     ],
     "platform": "ios"
   },
@@ -475,11 +475,11 @@
     "badge": null,
     "highlights": [
       "Controllo Haptic Touch",
-      "Info risoluzione logica e fisica del display"
+      "Informazioni sulla risoluzione logica e fisica del display"
     ],
     "highlights_en": [
       "Haptic Touch control",
-      "Display logical and physical resolution info"
+      "Details about the display’s logical and physical resolutions"
     ],
     "platform": "ios"
   },
@@ -488,14 +488,14 @@
     "date": "03/04/2024",
     "badge": null,
     "highlights": [
-      "Grafico Speed Test",
-      "Nuovi widget Device e Network",
-      "Supporto lingue: armeno, turco, russo, arabo, coreano, polacco"
+      "Grafico del test di velocità",
+      "Nuovi widget Dispositivo e Rete",
+      "Aggiunto il supporto per armeno, turco, russo, arabo, coreano e polacco"
     ],
     "highlights_en": [
-      "Speed Test chart",
+      "Speed test chart",
       "New Device and Network widgets",
-      "Language support: Armenian, Turkish, Russian, Arabic, Korean, Polish"
+      "Added support for Armenian, Turkish, Russian, Arabic, Korean and Polish"
     ],
     "platform": "ios"
   },
@@ -504,9 +504,9 @@
     "date": "09/03/2024",
     "badge": "major",
     "highlights": [
-      "Compatibilità Apple Watch (watchOS 10+)",
+      "Compatibilità con Apple Watch (watchOS 10 e versioni successive)",
       "App nativa SwiftUI per watchOS",
-      "Pulizia RAM su Apple Watch"
+      "Pulizia della RAM su Apple Watch"
     ],
     "highlights_en": [
       "Apple Watch compatibility (watchOS 10+)",
@@ -520,12 +520,12 @@
     "date": "07/02/2024",
     "badge": null,
     "highlights": [
-      "Test display colore personalizzato",
-      "Fix auricolari Bluetooth"
+      "Test del display con un colore personalizzato",
+      "Risolto un problema con gli auricolari Bluetooth"
     ],
     "highlights_en": [
-      "Custom color display test",
-      "Fix Bluetooth earphones"
+      "Display test with a custom color",
+      "Fixed an issue with Bluetooth earphones"
     ],
     "platform": "ios"
   },
@@ -534,12 +534,12 @@
     "date": "06/02/2024",
     "badge": null,
     "highlights": [
-      "Test display colore personalizzato",
-      "Fix auricolari Bluetooth"
+      "Test del display con un colore personalizzato",
+      "Risolto un problema con gli auricolari Bluetooth"
     ],
     "highlights_en": [
-      "Custom color display test",
-      "Fix Bluetooth earphones"
+      "Display test with a custom color",
+      "Fixed an issue with Bluetooth earphones"
     ],
     "platform": "ios"
   },
@@ -548,7 +548,7 @@
     "date": "02/01/2024",
     "badge": "fix",
     "highlights": [
-      "Fix minori"
+      "Correzioni minori"
     ],
     "highlights_en": [
       "Minor fixes"
@@ -560,12 +560,12 @@
     "date": "19/12/2023",
     "badge": null,
     "highlights": [
-      "Effetto grafico acquisto in-app",
-      "Fix crash dispositivi senza NFC"
+      "Effetto grafico per gli acquisti in-app",
+      "Risolto un problema che causava la chiusura dell’app sui dispositivi senza NFC"
     ],
     "highlights_en": [
-      "Graphic effect for in-app purchase",
-      "Fix crash on devices without NFC"
+      "Visual effect for in-app purchases",
+      "Fixed a crash on devices without NFC"
     ],
     "platform": "ios"
   },
@@ -574,7 +574,7 @@
     "date": "17/11/2023",
     "badge": null,
     "highlights": [
-      "Widget large ed extra-large Home Screen"
+      "Widget grandi ed extra large per la schermata Home"
     ],
     "highlights_en": [
       "Large and extra-large Home Screen widgets"
@@ -587,13 +587,13 @@
     "badge": null,
     "highlights": [
       "Test DNS Lookup",
-      "Supporto lingua ceca",
-      "Fix crash Slide Over iPad"
+      "Supporto per la lingua ceca",
+      "Risolto un problema che causava la chiusura dell’app in Slide Over su iPad"
     ],
     "highlights_en": [
       "DNS Lookup test",
       "Czech language support",
-      "Fix crash in iPad Slide Over"
+      "Fixed a crash when using Slide Over on iPad"
     ],
     "platform": "ios"
   },
@@ -602,14 +602,14 @@
     "date": "08/10/2023",
     "badge": null,
     "highlights": [
-      "Nuove info CPU e Display",
+      "Nuove informazioni sulla CPU e sul display",
       "Test Traceroute",
-      "Mail feedback da app terze"
+      "Invio di feedback via email da app di terze parti"
     ],
     "highlights_en": [
-      "New CPU and Display info",
+      "New CPU and display details",
       "Traceroute test",
-      "Feedback mail from third-party apps"
+      "Send feedback by email from third-party apps"
     ],
     "platform": "ios"
   },
@@ -618,12 +618,12 @@
     "date": "26/09/2023",
     "badge": null,
     "highlights": [
-      "Supporto iPhone 15",
-      "Fix colori icone widget"
+      "Supporto per iPhone 15",
+      "Corretti i colori delle icone dei widget"
     ],
     "highlights_en": [
       "Support for iPhone 15",
-      "Fix widget icon colors"
+      "Fixed widget icon colors"
     ],
     "platform": "ios"
   },
@@ -632,14 +632,14 @@
     "date": "2023",
     "badge": null,
     "highlights": [
-      "Algoritmo pulizia RAM migliorato",
-      "Supporto iPhone 15",
-      "Fix animazioni"
+      "Migliorato l’algoritmo di pulizia della RAM",
+      "Supporto per iPhone 15",
+      "Corretti alcuni problemi con le animazioni"
     ],
     "highlights_en": [
       "Improved RAM cleanup algorithm",
       "Support for iPhone 15",
-      "Fix animations"
+      "Fixed animation issues"
     ],
     "platform": "ios"
   },
@@ -648,14 +648,14 @@
     "date": "2023",
     "badge": "fix",
     "highlights": [
-      "Fix crash pulizia RAM",
-      "Fix sezione Network",
-      "Fix crash CPU su iPad"
+      "Risolto un problema che causava la chiusura dell’app durante la pulizia della RAM",
+      "Risolto un problema nella sezione Rete",
+      "Risolto un problema che causava la chiusura dell’app nella sezione CPU su iPad"
     ],
     "highlights_en": [
-      "Fix crash during RAM cleanup",
-      "Fix Network section",
-      "Fix CPU crash on iPad"
+      "Fixed a crash during RAM cleanup",
+      "Fixed an issue in the Network section",
+      "Fixed a crash in the CPU section on iPad"
     ],
     "platform": "ios"
   },
@@ -664,15 +664,15 @@
     "date": "2023",
     "badge": "major",
     "highlights": [
-      "Widget StandBy Mode (iOS 17)",
+      "Widget per StandBy su iOS 17",
       "Grafici SwiftUI",
-      "Siri Shortcuts nativo (iOS 16+)",
-      "Rimosso supporto iOS 14"
+      "Supporto nativo per i comandi rapidi di Siri (iOS 16 e versioni successive)",
+      "Rimosso il supporto per iOS 14"
     ],
     "highlights_en": [
-      "StandBy Mode widgets (iOS 17)",
+      "StandBy widgets for iOS 17",
       "SwiftUI charts",
-      "Native Siri Shortcuts (iOS 16+)",
+      "Native support for Siri Shortcuts (iOS 16 or later)",
       "Dropped iOS 14 support"
     ],
     "platform": "ios"
@@ -682,7 +682,7 @@
     "date": "2023",
     "badge": null,
     "highlights": [
-      "Opzione per nascondere RAM inattiva"
+      "Opzione per nascondere la RAM inattiva"
     ],
     "highlights_en": [
       "Option to hide inactive RAM"
@@ -694,10 +694,10 @@
     "date": "2023",
     "badge": "fix",
     "highlights": [
-      "Bug fix versione Mac"
+      "Corretto un bug nella versione per Mac"
     ],
     "highlights_en": [
-      "Bug fix Mac version"
+      "Fixed a bug in the Mac version"
     ],
     "platform": "ios"
   },
@@ -706,10 +706,10 @@
     "date": "2023",
     "badge": null,
     "highlights": [
-      "Algoritmo pulizia RAM ottimizzato per iPad M1/M2"
+      "Ottimizzato l’algoritmo di pulizia della RAM per iPad con chip M1 o M2"
     ],
     "highlights_en": [
-      "RAM cleanup algorithm optimized for iPad M1/M2"
+      "Optimized RAM cleanup for iPad models with the M1 or M2 chip"
     ],
     "platform": "ios"
   },
@@ -718,7 +718,7 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Nuove Siri Shortcuts"
+      "Nuovi comandi rapidi di Siri"
     ],
     "highlights_en": [
       "New Siri Shortcuts"
@@ -730,7 +730,7 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Nuove Siri Shortcuts"
+      "Nuovi comandi rapidi di Siri"
     ],
     "highlights_en": [
       "New Siri Shortcuts"
@@ -742,14 +742,14 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Test Touch ID / Face ID",
+      "Test di Touch ID e Face ID",
       "Nuove animazioni",
-      "Fix Split View e Slide Over iPad"
+      "Risolti problemi con Split View e Slide Over su iPad"
     ],
     "highlights_en": [
-      "Touch ID / Face ID test",
+      "Touch ID and Face ID tests",
       "New animations",
-      "Fix iPad Split View and Slide Over"
+      "Fixed issues with Split View and Slide Over on iPad"
     ],
     "platform": "ios"
   },
@@ -758,12 +758,12 @@
     "date": "2022",
     "badge": "fix",
     "highlights": [
-      "Fix UI iPad",
-      "Fix light/dark mode"
+      "Corretta l’interfaccia su iPad",
+      "Risolto un problema con le modalità chiara e scura"
     ],
     "highlights_en": [
-      "Fix iPad UI",
-      "Fix light/dark mode"
+      "Fixed an interface issue on iPad",
+      "Fixed an issue with light and dark modes"
     ],
     "platform": "ios"
   },
@@ -772,12 +772,12 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Riordinamento pannelli schermata principale",
-      "Fix storage"
+      "Possibilità di riordinare i pannelli della schermata principale",
+      "Risolto un problema con lo spazio di archiviazione"
     ],
     "highlights_en": [
-      "Reordering of main screen panels",
-      "Fix storage"
+      "You can now rearrange panels on the main screen",
+      "Fixed a storage issue"
     ],
     "platform": "ios"
   },
@@ -786,10 +786,10 @@
     "date": "2022",
     "badge": "fix",
     "highlights": [
-      "Bug fix iPad"
+      "Corretto un bug su iPad"
     ],
     "highlights_en": [
-      "Bug fix iPad"
+      "Fixed a bug on iPad"
     ],
     "platform": "ios"
   },
@@ -798,12 +798,12 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Supporto nuovi iPad",
-      "Bug fix"
+      "Supporto per i nuovi modelli di iPad",
+      "Corretto un bug"
     ],
     "highlights_en": [
       "Support for new iPad models",
-      "Bug fix"
+      "Fixed a bug"
     ],
     "platform": "ios"
   },
@@ -812,12 +812,12 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Impostazione manuale Light/Dark mode",
-      "Data creazione nel report PDF"
+      "Selezione manuale della modalità chiara o scura",
+      "Data di creazione nel report PDF"
     ],
     "highlights_en": [
-      "Manual Light/Dark mode setting",
-      "Creation date in PDF report"
+      "Manual selection of light or dark mode",
+      "Creation date in the PDF report"
     ],
     "platform": "ios"
   },
@@ -826,14 +826,14 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Auto Light/Dark mode",
-      "Verifica connettività 5G",
-      "Verifica ricarica rapida",
-      "Rilevamento schermo OLED",
-      "Test luminosità display"
+      "Passaggio automatico dalla modalità chiara a quella scura e viceversa",
+      "Verifica della connettività 5G",
+      "Verifica della ricarica rapida",
+      "Rilevamento dei display OLED",
+      "Test della luminosità del display"
     ],
     "highlights_en": [
-      "Auto Light/Dark mode",
+      "Automatic switching between light and dark modes",
       "5G connectivity check",
       "Fast charging check",
       "OLED screen detection",
@@ -846,10 +846,10 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Test bussola nel Test Kit"
+      "Test della bussola nel Test Kit"
     ],
     "highlights_en": [
-      "Compass test in Test Kit"
+      "Compass test in the Test Kit"
     ],
     "platform": "ios"
   },
@@ -858,11 +858,11 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Rich Notification RAM",
-      "Pulizia profonda RAM (PRO Kit)"
+      "Notifica avanzata sull’utilizzo della RAM",
+      "Pulizia approfondita della RAM (PRO Kit)"
     ],
     "highlights_en": [
-      "RAM Rich Notification",
+      "Rich notification for RAM usage",
       "Deep RAM cleanup (PRO Kit)"
     ],
     "platform": "ios"
@@ -872,7 +872,7 @@
     "date": "2022",
     "badge": "fix",
     "highlights": [
-      "Piccoli fix"
+      "Correzioni minori"
     ],
     "highlights_en": [
       "Minor fixes"
@@ -884,8 +884,8 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Widget Lock Screen (iOS 16)",
-      "Supporto iPhone 14"
+      "Widget per la schermata di blocco (iOS 16)",
+      "Supporto per iPhone 14"
     ],
     "highlights_en": [
       "Lock Screen widget (iOS 16)",
@@ -898,10 +898,10 @@
     "date": "2022",
     "badge": "fix",
     "highlights": [
-      "Fix pulizia RAM"
+      "Risolto un problema con la pulizia della RAM"
     ],
     "highlights_en": [
-      "Fix RAM cleanup"
+      "Fixed a RAM cleanup issue"
     ],
     "platform": "ios"
   },
@@ -910,7 +910,7 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Nuovi widget iOS 16"
+      "Nuovi widget per iOS 16"
     ],
     "highlights_en": [
       "New iOS 16 widgets"
@@ -922,12 +922,12 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Network Device Scanner",
+      "Scansione dei dispositivi in rete",
       "Test NFC",
       "Indirizzo MAC (macOS)"
     ],
     "highlights_en": [
-      "Network Device Scanner",
+      "Network device scanner",
       "NFC test",
       "MAC address (macOS)"
     ],
@@ -938,10 +938,10 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Personalizzazione colore testi widget"
+      "Personalizzazione del colore del testo nei widget"
     ],
     "highlights_en": [
-      "Widget text color customization"
+      "Customizable widget text colors"
     ],
     "platform": "ios"
   },
@@ -953,7 +953,7 @@
       "Grafici nel report PDF"
     ],
     "highlights_en": [
-      "Charts in PDF report"
+      "Charts in the PDF report"
     ],
     "platform": "ios"
   },
@@ -962,14 +962,14 @@
     "date": "2022",
     "badge": null,
     "highlights": [
-      "Nuovi widget iOS 14/15",
-      "Velocità download/upload nel widget iOS 13",
-      "Pulsante Pulisci archivio"
+      "Nuovi widget per iOS 14 e iOS 15",
+      "Velocità di download e upload nel widget per iOS 13",
+      "Pulsante “Pulisci archivio”"
     ],
     "highlights_en": [
-      "New iOS 14/15 widgets",
-      "Download/upload speed in iOS 13 widget",
-      "Clear archive button"
+      "New widgets for iOS 14 and iOS 15",
+      "Download and upload speeds in the iOS 13 widget",
+      "“Clear archive” button"
     ],
     "platform": "ios"
   },
@@ -978,11 +978,11 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Info Storage e CPU nel Today Widget",
-      "Notifiche temperatura"
+      "Dati sullo spazio di archiviazione e sulla CPU nel widget della vista Oggi",
+      "Notifiche sulla temperatura"
     ],
     "highlights_en": [
-      "Storage and CPU info in Today Widget",
+      "Storage and CPU information in the Today View widget",
       "Temperature notifications"
     ],
     "platform": "ios"
@@ -992,12 +992,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Fix grafico batteria",
-      "+50% velocità pulizia RAM"
+      "Corretto il grafico della batteria",
+      "Pulizia della RAM più veloce del 50%"
     ],
     "highlights_en": [
-      "Fix battery chart",
-      "+50% RAM cleanup speed"
+      "Fixed the battery chart",
+      "50% faster RAM cleanup"
     ],
     "platform": "ios"
   },
@@ -1018,7 +1018,7 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Notifiche temperatura dispositivo (Notification Kit)"
+      "Notifiche sulla temperatura del dispositivo (Notification Kit)"
     ],
     "highlights_en": [
       "Device temperature notifications (Notification Kit)"
@@ -1030,10 +1030,10 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Mostra/nasconde pannelli homepage"
+      "Opzione per mostrare o nascondere i pannelli della schermata principale"
     ],
     "highlights_en": [
-      "Show/hide homepage panels"
+      "Option to show or hide panels on the main screen"
     ],
     "platform": "ios"
   },
@@ -1042,12 +1042,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Visualizzazione spazio liberabile",
-      "Communication Notification iOS 15"
+      "Visualizzazione dello spazio di archiviazione recuperabile",
+      "Notifiche di comunicazione su iOS 15"
     ],
     "highlights_en": [
-      "Freeable space display",
-      "Communication Notification iOS 15"
+      "See how much storage space you can reclaim",
+      "Communication notifications on iOS 15"
     ],
     "platform": "ios"
   },
@@ -1056,10 +1056,10 @@
     "date": "2021",
     "badge": "fix",
     "highlights": [
-      "Fix crash all'avvio"
+      "Risolto un problema che causava la chiusura dell’app all’avvio"
     ],
     "highlights_en": [
-      "Fix crash on launch"
+      "Fixed a crash at launch"
     ],
     "platform": "ios"
   },
@@ -1068,12 +1068,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Colori widget personalizzabili",
-      "Soglia allarme Notification Kit"
+      "Colori personalizzabili per i widget",
+      "Soglia di avviso del Notification Kit"
     ],
     "highlights_en": [
       "Customizable widget colors",
-      "Notification Kit alarm threshold"
+      "Alert threshold for the Notification Kit"
     ],
     "platform": "ios"
   },
@@ -1082,7 +1082,7 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Siri Shortcuts per pulizia RAM",
+      "Comandi rapidi di Siri per la pulizia della RAM",
       "Grafico RAM nelle notifiche (iOS 15 + PRO/Notification Kit)"
     ],
     "highlights_en": [
@@ -1108,14 +1108,14 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Info display catturato",
-      "Riscritto codice RAM",
-      "Test Multitouch"
+      "Informazioni sulla duplicazione dello schermo",
+      "Riscritto il codice per la gestione della RAM",
+      "Test Multi-Touch"
     ],
     "highlights_en": [
-      "Mirrored display info",
-      "Rewritten RAM code",
-      "Multitouch test"
+      "Screen mirroring information",
+      "Rewrote the RAM management code",
+      "Multi-Touch test"
     ],
     "platform": "ios"
   },
@@ -1124,10 +1124,10 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Test Acid3 (Network)"
+      "Test Acid3 nella sezione Rete"
     ],
     "highlights_en": [
-      "Acid3 test (Network)"
+      "Acid3 test in the Network section"
     ],
     "platform": "ios"
   },
@@ -1136,16 +1136,16 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Ping Test",
-      "Slider luminosità torcia",
-      "Mappa nel test GPS",
-      "Decibel nel test microfono"
+      "Test di ping",
+      "Cursore per regolare la luminosità della torcia",
+      "Mappa nel test del GPS",
+      "Misurazione dei decibel nel test del microfono"
     ],
     "highlights_en": [
-      "Ping Test",
+      "Ping test",
       "Flashlight brightness slider",
-      "Map in GPS test",
-      "Decibel in microphone test"
+      "Map in the GPS test",
+      "Decibel readings in the microphone test"
     ],
     "platform": "ios"
   },
@@ -1154,7 +1154,7 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Conteggio frame rate display"
+      "Contatore dei fotogrammi al secondo del display"
     ],
     "highlights_en": [
       "Display frame rate counter"
@@ -1166,13 +1166,13 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Test sensore di prossimità",
-      "Frequenza test haptic",
+      "Test del sensore di prossimità",
+      "Frequenza del test del feedback aptico",
       "Migliorato Device Motion"
     ],
     "highlights_en": [
       "Proximity sensor test",
-      "Haptic test frequency",
+      "Haptic feedback test frequency",
       "Improved Device Motion"
     ],
     "platform": "ios"
@@ -1182,12 +1182,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Rimossa pulizia RAM dal PRO Kit (spostata in free)",
-      "Fix unità di misura sensori"
+      "La pulizia della RAM ora è gratuita e non richiede più il PRO Kit",
+      "Corrette le unità di misura dei sensori"
     ],
     "highlights_en": [
-      "Removed RAM cleanup from PRO Kit (moved to free)",
-      "Fix sensor measurement units"
+      "RAM cleanup is now free and no longer requires the PRO Kit",
+      "Corrected the units used for sensor readings"
     ],
     "platform": "ios"
   },
@@ -1197,12 +1197,12 @@
     "badge": "major",
     "highlights": [
       "Test Kit (sensori hardware)",
-      "Supporto Apple Pencil, torcia, coprocessore di movimento",
-      "Pulizia RAM più veloce"
+      "Supporto per Apple Pencil, torcia e coprocessore di movimento",
+      "Pulizia della RAM più veloce"
     ],
     "highlights_en": [
       "Test Kit (hardware sensors)",
-      "Support for Apple Pencil, flashlight, motion coprocessor",
+      "Support for Apple Pencil, the flashlight and the motion coprocessor",
       "Faster RAM cleanup"
     ],
     "platform": "ios"
@@ -1212,7 +1212,7 @@
     "date": "2021",
     "badge": "fix",
     "highlights": [
-      "Fix minori"
+      "Correzioni minori"
     ],
     "highlights_en": [
       "Minor fixes"
@@ -1224,7 +1224,7 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Supporto nuovi iPhone e iPad"
+      "Supporto per i nuovi modelli di iPhone e iPad"
     ],
     "highlights_en": [
       "Support for new iPhone and iPad models"
@@ -1236,12 +1236,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Supporto iOS/iPadOS 15",
-      "Fix Split View iPad"
+      "Supporto per iOS 15 e iPadOS 15",
+      "Risolto un problema con Split View su iPad"
     ],
     "highlights_en": [
-      "iOS/iPadOS 15 support",
-      "Fix iPad Split View"
+      "Support for iOS 15 and iPadOS 15",
+      "Fixed an issue with Split View on iPad"
     ],
     "platform": "ios"
   },
@@ -1250,12 +1250,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Copia info con tap (PRO Kit)",
-      "Fix pulsante pulizia"
+      "Copia dei dati con un tocco (PRO Kit)",
+      "Corretto il pulsante di pulizia"
     ],
     "highlights_en": [
-      "Copy info with tap (PRO Kit)",
-      "Fix cleanup button"
+      "Copy data with a tap (PRO Kit)",
+      "Fixed the cleanup button"
     ],
     "platform": "ios"
   },
@@ -1264,10 +1264,10 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Copia info con tap (PRO Kit)"
+      "Copia dei dati con un tocco (PRO Kit)"
     ],
     "highlights_en": [
-      "Copy info with tap (PRO Kit)"
+      "Copy data with a tap (PRO Kit)"
     ],
     "platform": "ios"
   },
@@ -1276,10 +1276,10 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Info barometro"
+      "Informazioni sul barometro"
     ],
     "highlights_en": [
-      "Barometer info"
+      "Barometer information"
     ],
     "platform": "ios"
   },
@@ -1288,12 +1288,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Rimosso banner Televideo² Pro",
-      "Fix widget"
+      "Rimosso il banner di Televideo² Pro",
+      "Risolto un problema con il widget"
     ],
     "highlights_en": [
-      "Removed Televideo² Pro banner",
-      "Fix widget"
+      "Removed the Televideo² Pro banner",
+      "Fixed a widget issue"
     ],
     "platform": "ios"
   },
@@ -1302,10 +1302,10 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Stima tempo rimanente carica/scarica batteria"
+      "Stima del tempo di ricarica e dell’autonomia residua della batteria"
     ],
     "highlights_en": [
-      "Estimated remaining battery charge/discharge time"
+      "Estimated time to fully charge the battery and remaining battery life"
     ],
     "platform": "ios"
   },
@@ -1314,12 +1314,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Shortcut pulizia RAM con pressione lunga sull'icona",
-      "Info Hotspot personale"
+      "Premi a lungo l’icona dell’app per accedere alla pulizia della RAM",
+      "Informazioni sull’hotspot personale"
     ],
     "highlights_en": [
-      "RAM cleanup shortcut with long press on the icon",
-      "Personal Hotspot info"
+      "Press and hold the app icon to access the RAM cleanup shortcut",
+      "Personal Hotspot information"
     ],
     "platform": "ios"
   },
@@ -1328,12 +1328,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Visualizzazione in-app report PDF",
-      "Redirect widget iOS 13 al dettaglio RAM"
+      "Visualizzazione dei report PDF nell’app",
+      "Il widget per iOS 13 apre la schermata dei dettagli della RAM"
     ],
     "highlights_en": [
       "In-app PDF report viewer",
-      "iOS 13 widget redirect to RAM detail"
+      "The iOS 13 widget now opens the RAM details screen"
     ],
     "platform": "ios"
   },
@@ -1342,7 +1342,7 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Rinnovata sezione Rete cellulare e Wi-Fi"
+      "Rinnovata la sezione dedicata alla rete cellulare e al Wi-Fi"
     ],
     "highlights_en": [
       "Redesigned Cellular Network and Wi-Fi section"
@@ -1354,14 +1354,14 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Info VPN, SSID, BSSID",
-      "Info core attivi e architettura processore",
-      "Info display bordi arrotondati"
+      "Informazioni su VPN, SSID e BSSID",
+      "Informazioni sui core attivi e sull’architettura del processore",
+      "Informazioni sugli angoli arrotondati del display"
     ],
     "highlights_en": [
-      "VPN, SSID, BSSID info",
-      "Active cores and processor architecture info",
-      "Rounded display edges info"
+      "VPN, SSID and BSSID information",
+      "Details about active cores and processor architecture",
+      "Information about rounded display corners"
     ],
     "platform": "ios"
   },
@@ -1370,12 +1370,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Introdotto PRO Kit",
-      "Fix Bluetooth"
+      "Introdotto il PRO Kit",
+      "Risolto un problema con il Bluetooth"
     ],
     "highlights_en": [
-      "Introduced PRO Kit",
-      "Fix Bluetooth"
+      "Introduced the PRO Kit",
+      "Fixed a Bluetooth issue"
     ],
     "platform": "ios"
   },
@@ -1384,10 +1384,10 @@
     "date": "2021",
     "badge": "fix",
     "highlights": [
-      "Fix acquisti in-app"
+      "Risolto un problema con gli acquisti in-app"
     ],
     "highlights_en": [
-      "Fix in-app purchases"
+      "Fixed an issue with in-app purchases"
     ],
     "platform": "ios"
   },
@@ -1397,7 +1397,7 @@
     "badge": null,
     "highlights": [
       "Notification Kit",
-      "Icona batteria dinamica"
+      "Icona dinamica della batteria"
     ],
     "highlights_en": [
       "Notification Kit",
@@ -1411,13 +1411,13 @@
     "badge": "major",
     "highlights": [
       "Report Kit (PDF)",
-      "Info zoom schermo",
-      "Info cuffie collegate"
+      "Informazioni sullo zoom dello schermo",
+      "Informazioni sulle cuffie collegate"
     ],
     "highlights_en": [
       "Report Kit (PDF)",
-      "Screen zoom info",
-      "Connected headphones info"
+      "Display Zoom information",
+      "Connected headphone details"
     ],
     "platform": "ios"
   },
@@ -1426,12 +1426,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Info dettagliate partizioni RAM",
-      "Nuove info sensori"
+      "Informazioni dettagliate sulle partizioni della RAM",
+      "Nuovi dati sui sensori"
     ],
     "highlights_en": [
-      "Detailed RAM partition info",
-      "New sensor info"
+      "Detailed information about RAM partitions",
+      "New sensor data"
     ],
     "platform": "ios"
   },
@@ -1440,12 +1440,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Grafico dettagliato RAM",
-      "Auto-refresh indirizzo IP"
+      "Grafico dettagliato dell’utilizzo della RAM",
+      "Aggiornamento automatico dell’indirizzo IP"
     ],
     "highlights_en": [
-      "Detailed RAM chart",
-      "Auto-refresh IP address"
+      "Detailed RAM usage chart",
+      "Automatic IP address updates"
     ],
     "platform": "ios"
   },
@@ -1454,13 +1454,13 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Info indirizzi IP",
-      "Info sensori",
-      "Grafici per singolo core CPU"
+      "Informazioni sugli indirizzi IP",
+      "Informazioni sui sensori",
+      "Grafici per ciascun core della CPU"
     ],
     "highlights_en": [
-      "IP address info",
-      "Sensor info",
+      "IP address information",
+      "Sensor information",
       "Per-core CPU charts"
     ],
     "platform": "ios"
@@ -1470,10 +1470,10 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Notifiche quando RAM occupata supera il 95%"
+      "Notifiche quando l’utilizzo della RAM supera il 95%"
     ],
     "highlights_en": [
-      "Notifications when used RAM exceeds 95%"
+      "Notifications when RAM usage exceeds 95%"
     ],
     "platform": "ios"
   },
@@ -1482,7 +1482,7 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Pulizia RAM"
+      "Pulizia della RAM"
     ],
     "highlights_en": [
       "RAM cleanup"
@@ -1494,12 +1494,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Colorazione automatica grafici",
-      "Icone al posto di Sì/No"
+      "Colorazione automatica dei grafici",
+      "Icone al posto di “Sì” e “No”"
     ],
     "highlights_en": [
       "Automatic chart coloring",
-      "Icons instead of Yes/No"
+      "Icons instead of “Yes” and “No”"
     ],
     "platform": "ios"
   },
@@ -1508,12 +1508,12 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Info indirizzo IP",
-      "Widget medium iOS 14 (CPU, RAM, Storage, Batteria)"
+      "Informazioni sull’indirizzo IP",
+      "Widget di medie dimensioni per iOS 14 con dati su CPU, RAM, spazio di archiviazione e batteria"
     ],
     "highlights_en": [
-      "IP address info",
-      "Medium iOS 14 widget (CPU, RAM, Storage, Battery)"
+      "IP address information",
+      "Medium-sized iOS 14 widget showing CPU usage, RAM, storage and battery status"
     ],
     "platform": "ios"
   },
@@ -1522,10 +1522,10 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Personalizzazione colore grafici"
+      "Personalizzazione del colore dei grafici"
     ],
     "highlights_en": [
-      "Chart color customization"
+      "Customizable chart colors"
     ],
     "platform": "ios"
   },
@@ -1534,14 +1534,14 @@
     "date": "2021",
     "badge": null,
     "highlights": [
-      "Versione iPad",
-      "Fix localizzazioni",
-      "Fix widget"
+      "Versione per iPad",
+      "Corretti alcuni problemi di localizzazione",
+      "Risolto un problema con il widget"
     ],
     "highlights_en": [
       "iPad version",
-      "Fix localizations",
-      "Fix widget"
+      "Fixed localization issues",
+      "Fixed a widget issue"
     ],
     "platform": "ios"
   },
@@ -1551,7 +1551,7 @@
     "badge": null,
     "highlights": [
       "Nuove localizzazioni",
-      "Fix vari"
+      "Correzioni varie"
     ],
     "highlights_en": [
       "New localizations",
@@ -1564,13 +1564,13 @@
     "date": "2021",
     "badge": "first",
     "highlights": [
-      "Release iniziale",
-      "Pannelli: Device, RAM, Storage, CPU, Network, Batteria, Display, Fotocamera",
-      "Widget iOS 14"
+      "Prima versione",
+      "Pannelli per dispositivo, RAM, archiviazione, CPU, rete, batteria, display e fotocamera",
+      "Widget per iOS 14"
     ],
     "highlights_en": [
       "Initial release",
-      "Panels: Device, RAM, Storage, CPU, Network, Battery, Display, Camera",
+      "Panels for device information, RAM, storage, CPU, network, battery, display and camera",
       "iOS 14 widget"
     ],
     "platform": "ios"

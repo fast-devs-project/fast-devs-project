@@ -7,31 +7,31 @@
     "badge_en": "Most popular",
     "image": "images/kit/pro-kit.webp",
     "gradient": "linear-gradient(135deg,#D4A017,#F59E0B)",
-    "description": "Sblocca con un unico acquisto una tantum le funzionalità di tutti gli altri kit, insieme a strumenti avanzati esclusivi.",
-    "description_en": "Unlock the features of all other kits, plus exclusive advanced tools, with a single one-time purchase.",
+    "description": "Con un solo acquisto sblocchi tutte le funzioni degli altri kit disponibili sulla tua piattaforma e accedi a strumenti avanzati esclusivi.",
+    "description_en": "Unlock all the features of the other kits available on your platform, plus exclusive tools, with one purchase.",
     "features": [
-      "Accesso alle funzionalità di tutti gli altri kit disponibili sulla piattaforma",
-      "Pulizia profonda della memoria RAM",
-      "Analisi dei file .synced, con dati su salute, cicli, capacità, temperature e utilizzo della batteria, quando presenti nel file",
-      "Copia e incolla dei dati visualizzati",
-      "Scelta delle unità di misura per temperatura, distanza, altitudine e pressione",
+      "Usa tutte le funzioni degli altri kit disponibili sulla tua piattaforma",
+      "Esegui una pulizia approfondita della RAM",
+      "Analizza i file .synced per consultare i dati disponibili su stato di salute, cicli di ricarica, capacità, temperatura e utilizzo della batteria",
+      "Copia e incolla i dati visualizzati",
+      "Scegli le unità di misura per temperatura, distanza, altitudine e pressione",
       {
         "platform": "iPhone e iPad",
         "items": [
-          "Condivisione dei dati del dispositivo sulla rete locale, consultabili da un browser o da Device Monitor² per Mac tramite codice di accesso"
+          "Condividi i dati del dispositivo sulla rete locale e usa un codice di accesso per consultarli da un browser o da Device Monitor² per Mac"
         ]
       }
     ],
     "features_en": [
-      "Access to the features of all other kits available on your platform",
-      "Deep RAM cleaning",
-      "Analyze .synced files for battery health, cycles, capacity, temperatures, and usage, when included in the file",
-      "Copy and paste for displayed data",
-      "A choice of measurement units for temperature, distance, altitude, and pressure",
+      "Use every feature of the other kits available on your platform",
+      "Run a deep RAM cleanup",
+      "Analyze .synced files to see available data on battery health, charge cycles, capacity, temperature and usage",
+      "Copy and paste the data you see",
+      "Choose units for temperature, distance, altitude and pressure",
       {
         "platform": "iPhone and iPad",
         "items": [
-          "Share device data over your local network and view it in a browser or Device Monitor² for Mac using an access code"
+          "Share device data over your local network and use an access code to view it in a browser or in Device Monitor² for Mac"
         ]
       }
     ]
@@ -44,22 +44,22 @@
     "badge_en": "Latest",
     "image": "images/kit/pip-kit.webp",
     "gradient": "linear-gradient(135deg,#14B8A6,#06B6D4)",
-    "description": "Monitora RAM, CPU, NETWORK e, sui dispositivi compatibili, gli FPS dello schermo in Picture in Picture su iPhone e iPad mentre usi altre app.",
-    "description_en": "Monitor RAM, CPU, NETWORK and, on compatible devices, screen FPS in Picture in Picture on iPhone and iPad while using other apps.",
+    "description": "Con Picture in Picture su iPhone e iPad puoi monitorare RAM, CPU e traffico di rete mentre usi altre app. Sui dispositivi compatibili puoi vedere anche il numero di fotogrammi al secondo (FPS).",
+    "description_en": "Use Picture in Picture on iPhone and iPad to monitor RAM usage, CPU usage and network traffic while you use other apps. On supported devices, you can also track the frame rate in frames per second (FPS).",
     "features": [
       "Pannello RAM in Picture in Picture",
       "Pannello CPU in Picture in Picture",
-      "Pannello NETWORK in Picture in Picture",
-      "FPS dei fotogrammi catturati dallo schermo in Picture in Picture (iOS/iPadOS 27 o successivi, dispositivi compatibili)",
-      "Visibile sopra qualsiasi altra app",
-      "Modalità compact e extended"
+      "Pannello di rete in Picture in Picture",
+      "Frequenza di acquisizione dello schermo (FPS) in modalità Picture in Picture sui dispositivi supportati con iOS 27, iPadOS 27 o versioni successive",
+      "Finestra sempre visibile sopra le altre app",
+      "Modalità compatta ed estesa"
     ],
     "features_en": [
       "RAM panel in Picture in Picture",
       "CPU panel in Picture in Picture",
-      "NETWORK panel in Picture in Picture",
-      "FPS of frames captured from the screen in Picture in Picture (iOS/iPadOS 27 or later, compatible devices)",
-      "Visible above any other app",
+      "Network panel in Picture in Picture",
+      "Screen capture frame rate in Picture in Picture (supported devices running iOS 27, iPadOS 27 or later)",
+      "A floating window that stays visible over other apps",
       "Compact and extended modes"
     ]
   },
@@ -71,57 +71,57 @@
     "badge_en": null,
     "image": "images/kit/test-kit.webp",
     "gradient": "linear-gradient(135deg,#3B82F6,#2563EB)",
-    "description": "Verifica hardware, sensori e rete su iPhone, iPad e Mac, con test disponibili in base al dispositivo.",
-    "description_en": "Test hardware, sensors and networks on iPhone, iPad and Mac, with tests depending on your device.",
+    "description": "Verifica il funzionamento di hardware, sensori e rete su iPhone, iPad e Mac. I test disponibili variano in base al dispositivo.",
+    "description_en": "Test your hardware, sensors and network connection on iPhone, iPad and Mac. Available tests vary by device.",
     "features": [
-      "Bluetooth, Microfono, Volume, Altoparlanti e Fotocamera",
+      "Bluetooth, microfono, volume, altoparlanti e fotocamera",
       "Test della GPU “WebGL Rendering”",
-      "Strumenti di rete: Ping, Traceroute, DNS Lookup, Acid3, Speed Test e scansione dei dispositivi di rete",
+      "Strumenti di rete per ping, traceroute, ricerca DNS, Acid3, test di velocità e scansione dei dispositivi in rete",
       {
         "platform": "iPhone e iPad",
         "items": [
-          "GPS, Bussola e Altimetro",
-          "Accelerometro, Shake, Magnetometro, Giroscopio e Barometro",
-          "Device Motion, Coprocessore di Movimento e Pedometro",
-          "iBeacon, NFC e Sensore di Prossimità",
+          "GPS, bussola e altimetro",
+          "Accelerometro, rilevamento dello scuotimento, magnetometro, giroscopio e barometro",
+          "Movimento del dispositivo, coprocessore di movimento e contapassi",
+          "iBeacon, NFC e sensore di prossimità",
           "Touch ID o Face ID, se disponibili",
-          "Vibrazione, Feedback Aptico e Flash",
-          "LiDAR sui dispositivi compatibili: profondità, nuvole di punti, mesh 3D e misurazione delle distanze",
-          "Luminosità, Touchscreen con una griglia per verificare l'intera superficie e Multi-touch",
-          "Colori dello schermo, anche personalizzati, e lampeggio"
+          "Vibrazione, feedback aptico e flash",
+          "Misurazione di profondità e distanze, nuvole di punti e mesh 3D con LiDAR sui dispositivi compatibili",
+          "Luminosità, Multi-Touch e griglia per testare l’intera superficie del touchscreen",
+          "Test del display con colori personalizzati e intermittenti"
         ]
       },
       {
         "platform": "Mac",
         "items": [
           "Touch ID, se disponibile",
-          "JavaScript tra gli strumenti di rete"
+          "Test JavaScript tra gli strumenti di rete"
         ]
       }
     ],
     "features_en": [
-      "Bluetooth, Microphone, Volume, Speakers and Camera",
+      "Bluetooth, microphone, volume, speakers and camera",
       "“WebGL Rendering” GPU test",
-      "Network tools: Ping, Traceroute, DNS Lookup, Acid3, Speed Test and network device scanning",
+      "Network tools for ping, traceroute, DNS lookups, Acid3, speed tests and device discovery",
       {
         "platform": "iPhone and iPad",
         "items": [
-          "GPS, Compass and Altimeter",
-          "Accelerometer, Shake, Magnetometer, Gyroscope and Barometer",
-          "Device Motion, Motion Coprocessor and Pedometer",
-          "iBeacon, NFC and Proximity Sensor",
+          "GPS, compass and altimeter",
+          "Accelerometer, shake detection, magnetometer, gyroscope and barometer",
+          "Device motion, motion coprocessor and pedometer",
+          "iBeacon, NFC and proximity sensor",
           "Touch ID or Face ID, if available",
-          "Vibration, Haptic Feedback and Flash",
-          "LiDAR on compatible devices: depth, point clouds, 3D meshes and distance measurements",
-          "Brightness, Touchscreen with a grid to check the entire surface and Multi-touch",
-          "Screen colors, including custom colors, and blinking"
+          "Vibration, haptic feedback and flash",
+          "LiDAR depth and distance measurements, point clouds and 3D meshes on supported devices",
+          "Brightness, Multi-Touch and a grid to test the entire touchscreen",
+          "Display tests with custom and flashing colors"
         ]
       },
       {
         "platform": "Mac",
         "items": [
           "Touch ID, if available",
-          "JavaScript among the network tools"
+          "JavaScript test in the network tools section"
         ]
       }
     ]
@@ -134,21 +134,21 @@
     "badge_en": null,
     "image": "images/kit/report-kit.webp",
     "gradient": "linear-gradient(135deg,#06B6D4,#38BDF8)",
-    "description": "Esporta un report completo con tutte le specifiche del tuo dispositivo in più formati.",
-    "description_en": "Export a complete report with all your device specifications in multiple formats.",
+    "description": "Esporta un report con tutte le specifiche del dispositivo nel formato che preferisci.",
+    "description_en": "Export a full report of your device’s specifications in your preferred format.",
     "features": [
-      "Export in formato PDF",
-      "Export in formato CSV",
-      "Export in formato XLSX (Excel)",
-      "Export in formato RTF",
-      "Informazioni hardware dettagliate e grafici dei pannelli visibili nel report PDF"
+      "Esportazione in formato PDF",
+      "Esportazione in formato CSV",
+      "Esportazione in formato XLSX (Excel)",
+      "Esportazione in formato RTF",
+      "Dettagli sull’hardware e grafici dei pannelli visibili inclusi nel report PDF"
     ],
     "features_en": [
       "Export as PDF",
       "Export as CSV",
       "Export as XLSX (Excel)",
       "Export as RTF",
-      "Detailed hardware information and charts for visible panels in the PDF report"
+      "Hardware details and charts from visible panels in the PDF report"
     ]
   },
   {
@@ -159,17 +159,17 @@
     "badge_en": null,
     "image": "images/kit/notification-kit.webp",
     "gradient": "linear-gradient(135deg,#FBBF24,#F59E0B)",
-    "description": "Ricevi un avviso quando la RAM è quasi piena o la temperatura del dispositivo è elevata, nelle fasce orarie che preferisci.",
-    "description_en": "Get alerted when RAM is almost full or the device temperature rises, during the time ranges you prefer.",
+    "description": "Scegli quando ricevere gli avvisi se la RAM è quasi piena o la temperatura del dispositivo è elevata.",
+    "description_en": "Choose when to receive alerts if RAM is nearly full or your device’s temperature is high.",
     "features": [
       "Avviso quando la RAM è quasi piena",
-      "Avviso quando la temperatura è elevata",
-      "Fasce orarie personalizzabili per la consegna degli avvisi"
+      "Avviso quando la temperatura del dispositivo è elevata",
+      "Fasce orarie personalizzabili per gli avvisi"
     ],
     "features_en": [
       "Alert when RAM is almost full",
-      "Alert when the device temperature rises",
-      "Custom time ranges for receiving alerts"
+      "Alert when your device’s temperature is high",
+      "Custom alert schedules"
     ]
   },
   {
@@ -180,8 +180,8 @@
     "badge_en": null,
     "image": "images/kit/ads-kit.webp",
     "gradient": "linear-gradient(135deg,#EF4444,#DC2626)",
-    "description": "Rimuovi i banner promozionali dall'app per un'esperienza pulita e senza distrazioni.",
-    "description_en": "Remove promotional banners from the app for a clean, distraction-free experience.",
+    "description": "Rimuovi i banner promozionali per usare l’app senza distrazioni.",
+    "description_en": "Remove promotional banners for a distraction-free experience.",
     "features": [
       "Rimozione dei banner promozionali",
       "Esperienza d'uso senza interruzioni"

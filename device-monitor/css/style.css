@@ -185,6 +185,7 @@ body::before {
 }
 
 .section-title {
+  text-wrap: balance;
   font-size: clamp(2rem, 5vw, 3.5rem);
   font-weight: 700;
   line-height: 1.1;
@@ -1586,6 +1587,7 @@ body::before {
 
   .changelog-version-col {
     flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     min-width: unset;
   }
@@ -1607,7 +1609,11 @@ body::before {
   }
 
   .stats-row {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stat-item {
+    padding-inline: 0.5rem;
   }
 }
 

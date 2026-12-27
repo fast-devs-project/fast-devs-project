@@ -16,8 +16,8 @@
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-2.webp",
-          "alt": "Device Monitor² su iPhone Duo – Monitoraggio di CPU, GPU e rete",
-          "alt_en": "Device Monitor² on iPhone Duo – CPU, GPU and network monitoring"
+          "alt": "Device Monitor² su iPhone Duo – Utilizzo della CPU, funzioni della GPU e traffico di rete",
+          "alt_en": "Device Monitor² on iPhone Duo – CPU usage, GPU features and network traffic"
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-3.webp",
@@ -41,8 +41,8 @@
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-7.webp",
-          "alt": "Device Monitor² su iPhone Duo – Test Kit per la diagnostica hardware",
-          "alt_en": "Device Monitor² on iPhone Duo – Hardware diagnostics with Test Kit"
+          "alt": "Device Monitor² su iPhone Duo – Test di sensori, audio e periferiche con Test Kit",
+          "alt_en": "Device Monitor² on iPhone Duo – Sensor, audio and peripheral tests with Test Kit"
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-8.webp",
@@ -69,8 +69,8 @@
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-2.webp",
-        "alt": "Device Monitor² su iPhone – Monitoraggio di CPU, GPU e rete",
-        "alt_en": "Device Monitor² on iPhone – CPU, GPU and network monitoring"
+        "alt": "Device Monitor² su iPhone – Utilizzo della CPU, funzioni della GPU e traffico di rete",
+        "alt_en": "Device Monitor² on iPhone – CPU usage, GPU features and network traffic"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-3.webp",
@@ -94,8 +94,8 @@
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-7.webp",
-        "alt": "Device Monitor² su iPhone – Test Kit per la diagnostica hardware",
-        "alt_en": "Device Monitor² on iPhone – Hardware diagnostics with Test Kit"
+        "alt": "Device Monitor² su iPhone – Test di sensori, audio e periferiche con Test Kit",
+        "alt_en": "Device Monitor² on iPhone – Sensor, audio and peripheral tests with Test Kit"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-8.webp",
@@ -124,8 +124,8 @@
       },
       {
         "url": "images/screenshots/ipad/ipad-2.webp",
-        "alt": "Device Monitor² su iPad – Monitoraggio di CPU, GPU e rete",
-        "alt_en": "Device Monitor² on iPad – CPU, GPU and network monitoring"
+        "alt": "Device Monitor² su iPad – Utilizzo della CPU, funzioni della GPU e traffico di rete",
+        "alt_en": "Device Monitor² on iPad – CPU usage, GPU features and network traffic"
       },
       {
         "url": "images/screenshots/ipad/ipad-3.webp",
@@ -149,8 +149,8 @@
       },
       {
         "url": "images/screenshots/ipad/ipad-7.webp",
-        "alt": "Device Monitor² su iPad – Test Kit per la diagnostica hardware",
-        "alt_en": "Device Monitor² on iPad – Hardware diagnostics with Test Kit"
+        "alt": "Device Monitor² su iPad – Test di sensori, audio e periferiche con Test Kit",
+        "alt_en": "Device Monitor² on iPad – Sensor, audio and peripheral tests with Test Kit"
       },
       {
         "url": "images/screenshots/ipad/ipad-8.webp",
@@ -199,7 +199,7 @@
       },
       {
         "url": "images/screenshots/watch/watch-7.webp",
-        "alt": "Device Monitor² su Apple Watch – Traffico di rete in download e upload",
+        "alt": "Device Monitor² su Apple Watch – Velocità di download e upload",
         "alt_en": "Device Monitor² on Apple Watch – Network download and upload speeds"
       },
       {
@@ -224,53 +224,53 @@
     "screenshots": [
       {
         "url": "images/screenshots/mac/mac0.webp",
-        "alt": "Device Monitor² su Mac – Schermata principale",
-        "alt_en": "Device Monitor² on Mac – Home screen"
+        "alt": "Device Monitor² su Mac – Informazioni sul dispositivo e utilizzo della RAM",
+        "alt_en": "Device Monitor² on Mac – Device information and RAM usage"
       },
       {
         "url": "images/screenshots/mac/mac1.webp",
-        "alt": "Device Monitor² su Mac – Schermata 1",
-        "alt_en": "Device Monitor² on Mac – Screen 1"
+        "alt": "Device Monitor² su Mac – Utilizzo dello spazio di archiviazione e della CPU",
+        "alt_en": "Device Monitor² on Mac – Storage and CPU usage"
       },
       {
         "url": "images/screenshots/mac/mac2.webp",
-        "alt": "Device Monitor² su Mac – Schermata 2",
-        "alt_en": "Device Monitor² on Mac – Screen 2"
+        "alt": "Device Monitor² su Mac – Utilizzo della CPU e dei singoli core",
+        "alt_en": "Device Monitor² on Mac – CPU usage by core"
       },
       {
         "url": "images/screenshots/mac/mac3.webp",
-        "alt": "Device Monitor² su Mac – Schermata 3",
-        "alt_en": "Device Monitor² on Mac – Screen 3"
+        "alt": "Device Monitor² su Mac – Informazioni sulla GPU e sul traffico di rete",
+        "alt_en": "Device Monitor² on Mac – GPU and network activity"
       },
       {
         "url": "images/screenshots/mac/mac4.webp",
-        "alt": "Device Monitor² su Mac – Schermata 4",
-        "alt_en": "Device Monitor² on Mac – Screen 4"
+        "alt": "Device Monitor² su Mac – Informazioni su batteria, display e fotocamera",
+        "alt_en": "Device Monitor² on Mac – Battery, display and camera information"
       },
       {
         "url": "images/screenshots/mac/mac5.webp",
-        "alt": "Device Monitor² su Mac – Schermata 5",
-        "alt_en": "Device Monitor² on Mac – Screen 5"
+        "alt": "Device Monitor² su Mac – Stato delle batterie del Mac e degli accessori collegati",
+        "alt_en": "Device Monitor² on Mac – Battery status for your Mac and connected accessories"
       },
       {
         "url": "images/screenshots/mac/mac6.webp",
-        "alt": "Device Monitor² su Mac – Schermata 6",
-        "alt_en": "Device Monitor² on Mac – Screen 6"
+        "alt": "Device Monitor² su Mac – Diagnostica hardware con Test Kit",
+        "alt_en": "Device Monitor² on Mac – Hardware diagnostics with Test Kit"
       },
       {
         "url": "images/screenshots/mac/mac7.webp",
-        "alt": "Device Monitor² su Mac – Schermata 7",
-        "alt_en": "Device Monitor² on Mac – Screen 7"
+        "alt": "Device Monitor² su Mac – Visualizzatore dei dati di analisi di iOS e iPadOS",
+        "alt_en": "Device Monitor² on Mac – iOS and iPadOS analytics viewer"
       },
       {
         "url": "images/screenshots/mac/mac8.webp",
-        "alt": "Device Monitor² su Mac – Schermata 8",
-        "alt_en": "Device Monitor² on Mac – Screen 8"
+        "alt": "Device Monitor² su Mac – Widget sulla scrivania",
+        "alt_en": "Device Monitor² on Mac – Desktop widgets"
       },
       {
         "url": "images/screenshots/mac/mac9.webp",
-        "alt": "Device Monitor² su Mac – Schermata 9",
-        "alt_en": "Device Monitor² on Mac – Screen 9"
+        "alt": "Device Monitor² su Mac – Accesso rapido dal Centro di Controllo",
+        "alt_en": "Device Monitor² on Mac – Quick access from Control Center"
       }
     ]
   }
