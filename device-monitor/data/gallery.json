@@ -229,8 +229,8 @@
       },
       {
         "url": "images/screenshots/mac/mac1.webp",
-        "alt": "Device Monitor² su Mac – Utilizzo di STORAGE e CPU",
-        "alt_en": "Device Monitor² on Mac – STORAGE and CPU usage"
+        "alt": "Device Monitor² su Mac – Utilizzo di RAM e STORAGE",
+        "alt_en": "Device Monitor² on Mac – RAM and STORAGE usage"
       },
       {
         "url": "images/screenshots/mac/mac2.webp",
@@ -239,8 +239,8 @@
       },
       {
         "url": "images/screenshots/mac/mac3.webp",
-        "alt": "Device Monitor² su Mac – Attività di GPU e NETWORK",
-        "alt_en": "Device Monitor² on Mac – GPU and NETWORK activity"
+        "alt": "Device Monitor² su Mac – Utilizzo della CPU, funzioni della GPU e attività di NETWORK",
+        "alt_en": "Device Monitor² on Mac – CPU usage, GPU features and NETWORK activity"
       },
       {
         "url": "images/screenshots/mac/mac4.webp",
@@ -249,28 +249,28 @@
       },
       {
         "url": "images/screenshots/mac/mac5.webp",
-        "alt": "Device Monitor² su Mac – BATTERIA del Mac e carica degli accessori collegati",
-        "alt_en": "Device Monitor² on Mac – BATTERY status for your Mac and connected accessories"
+        "alt": "Device Monitor² su Mac – Grafici di TEMPERATURE e velocità delle VENTOLE",
+        "alt_en": "Device Monitor² on Mac – TEMPERATURES and FANS charts"
       },
       {
         "url": "images/screenshots/mac/mac6.webp",
-        "alt": "Device Monitor² su Mac – Diagnostica hardware con Test Kit",
-        "alt_en": "Device Monitor² on Mac – Hardware diagnostics with Test Kit"
-      },
-      {
-        "url": "images/screenshots/mac/mac7.webp",
         "alt": "Device Monitor² su Mac – Visualizzatore dei dati di analisi di iOS e iPadOS",
         "alt_en": "Device Monitor² on Mac – iOS and iPadOS analytics viewer"
       },
       {
+        "url": "images/screenshots/mac/mac7.webp",
+        "alt": "Device Monitor² su Mac – Test Kit con prove per SENSORI, audio e periferiche",
+        "alt_en": "Device Monitor² on Mac – Test Kit checks for SENSORS, audio and peripherals"
+      },
+      {
         "url": "images/screenshots/mac/mac8.webp",
-        "alt": "Device Monitor² su Mac – Widget sulla scrivania",
-        "alt_en": "Device Monitor² on Mac – Desktop widgets"
+        "alt": "Device Monitor² su Mac – Report Kit con grafici di RAM e STORAGE nel PDF",
+        "alt_en": "Device Monitor² on Mac – Report Kit PDF with RAM and STORAGE charts"
       },
       {
         "url": "images/screenshots/mac/mac9.webp",
-        "alt": "Device Monitor² su Mac – Accesso rapido dal Centro di Controllo",
-        "alt_en": "Device Monitor² on Mac – Quick access from Control Center"
+        "alt": "Device Monitor² su Mac – Personalizzazione delle schede della dashboard",
+        "alt_en": "Device Monitor² on Mac – Dashboard card customization"
       }
     ]
   }
