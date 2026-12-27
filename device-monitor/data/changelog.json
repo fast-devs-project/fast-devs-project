@@ -1,9 +1,91 @@
 [
   {
+    "version": "27.3.0",
+    "platform": "ios",
+    "date": "",
+    "badge": ["latest", "major"],
+    "highlights": [
+      "Con il nuovo tema, gli anelli di CPU, RAM e STORAGE mostrano subito quante risorse stai usando. Tocca una scheda per aprire i dettagli o tienila premuta per spostarla o nasconderla.",
+      "Sul nuovo sfondo sfumato, le schede si affiancano in base allo spazio disponibile. L’anello di BATTERIA mostra la carica residua.",
+      "I widget seguono il tema e mantengono i tuoi colori. Abbiamo rinnovato anche le icone chiare e scure. Per tornare al tema classico, vai in Impostazioni → Altro → Usa tema classico.",
+      "DEVICE mostra un’illustrazione del tuo modello, lo stato termico e il tempo trascorso in attività e in riposo dall’ultimo riavvio.",
+      "Le griglie di SENSORI e FOTOCAMERE mostrano per prime le funzioni disponibili. Tocca il contatore per vedere l’elenco completo.",
+      "Ora iPhone Duo è pienamente supportato. FOTOCAMERE distingue le due fotocamere frontali e DISPLAY indica a quale schermo si riferisce la luminosità.",
+      "Su Apple Watch scorri o ruota la Digital Crown per passare dagli anelli di RAM, CPU e BATTERIA alle schede SENSORI, STORAGE, NETWORK e DISPLAY.",
+      "Su Apple Watch trovi anche grafici a torta, utilizzo dei singoli core, SENSORI per categoria e dati separati per Wi‑Fi e rete cellulare.",
+      "Con la diagnosi completa del Test Kit esegui controlli automatici e prove guidate, poi condividi i risultati in PDF. Il test di velocità parte automaticamente e può consumare molti dati.",
+      "Prova tastiera e mouse su iPhone e iPad, i gesti del trackpad su iPad e il rendering WebGL della GPU nel browser.",
+      "PiP Kit mostra quanti fotogrammi al secondo (FPS) vengono acquisiti dallo schermo. Espandi la finestra per vedere il grafico in tempo reale. La funzione richiede un dispositivo compatibile con iOS 27, iPadOS 27 o versioni successive.",
+      "I PDF del Report Kit si aprono con un riepilogo di DEVICE. Usa l’indice interattivo per raggiungere i grafici delle ultime 45 letture, anche per le schede nascoste.",
+      "NETWORK mostra il traffico in tempo reale, i dati inviati e ricevuti e come azzerare i contatori. La dashboard web ha nuovi riepiloghi per RAM e STORAGE.",
+      "Apri i dettagli della RAM dalla notifica o riattiva gli avvisi dalle impostazioni di sistema. Con Copia e incolla puoi copiare l’etichetta e il valore esattamente come appaiono."
+    ],
+    "highlights_en": [
+      "The new theme uses ring charts to show CPU, RAM and STORAGE usage at a glance. Tap a card for details or touch and hold to move or hide it.",
+      "Cards fit side by side on a new gradient background when there’s room. The BATTERY ring shows how much charge is left.",
+      "Widgets match your theme and keep your custom colors. The app icon has new light and dark variants. To switch back, go to Settings → Other → Use classic theme.",
+      "DEVICE shows an illustration of your model, its thermal state and how long it’s been awake and asleep since the last restart.",
+      "SENSORS and CAMERAS list available features first. Tap the count to see the full list.",
+      "Device Monitor² now fully supports iPhone Duo. CAMERAS distinguishes between the two front cameras, and DISPLAY tells you which screen the brightness reading refers to.",
+      "On Apple Watch, swipe or turn the Digital Crown to switch from the RAM, CPU and BATTERY rings to the SENSORS, STORAGE, NETWORK and DISPLAY cards.",
+      "Apple Watch also shows pie charts, CPU usage by core, SENSORS grouped by category and separate Wi‑Fi and cellular data.",
+      "Test Kit’s full diagnosis runs automatic checks, guides you through manual tests and saves the results in a shareable PDF. The speed test starts automatically and can use a lot of data.",
+      "Test your keyboard and mouse on iPhone and iPad, trackpad gestures on iPad and WebGL rendering in your browser.",
+      "PiP Kit shows how many frames per second are captured from your screen. Expand the window for a live chart. Available on supported devices running iOS 27, iPadOS 27 or later.",
+      "Report Kit PDFs open with a DEVICE summary. Use the interactive table of contents to jump to charts of the last 45 readings, even for hidden cards.",
+      "NETWORK shows live traffic, data sent and received, and how to reset the counters. The web dashboard has new RAM and STORAGE summaries.",
+      "Open RAM details from an alert or turn alerts back on in system settings. With Copy & Paste enabled, copy labels and values exactly as shown."
+    ]
+  },
+  {
+    "version": "27.3.0",
+    "platform": "macos",
+    "date": "",
+    "badge": ["latest", "major"],
+    "highlights": [
+      "Il nuovo tema per Mac affianca un grafico ad anello ai valori di CPU, RAM e STORAGE su uno sfondo sfumato. Fai clic per aprire i dettagli o usa il tasto destro per riordinare e nascondere le schede.",
+      "I widget sulla Scrivania seguono il tema e mantengono i tuoi colori. Vedi subito le modifiche ai colori dei grafici e ripristina quelli predefiniti con un clic destro.",
+      "Per tornare all’aspetto precedente, vai in Impostazioni → Altro → Usa tema classico.",
+      "DEVICE mostra un’illustrazione del tuo modello, lo stato termico e il tempo trascorso in attività e in riposo dall’ultimo riavvio.",
+      "In TEMPERATURE confronti CPU, GPU, SSD e BATTERIA su un unico grafico, in base ai SENSORI disponibili sul Mac.",
+      "In VENTOLE confronti la velocità di ogni ventola in tempo reale con i suoi limiti e con la velocità richiesta da macOS.",
+      "Sui Mac senza batteria integrata, ALIMENTAZIONE mostra il consumo stimato in watt, la corrente in ingresso e lo stato del risparmio energetico. L’anello confronta il consumo con la potenza dell’alimentatore, se nota.",
+      "Il grafico di ALIMENTAZIONE mostra minimo, media e massimo della sessione. Anche i widget di medie dimensioni con grafici mostrano i watt.",
+      "BATTERIA separa i consumi del Mac e i valori in ingresso dai dati della batteria integrata. Su tutti i Mac puoi controllare la carica degli accessori USB e Bluetooth compatibili.",
+      "In DISPLAY scegli il monitor da seguire e vedi quanti schermi sono in uso, con le risoluzioni e le frequenze di aggiornamento supportate.",
+      "NETWORK mostra standard Wi‑Fi, banda, canale, segnale, rumore e velocità di trasmissione, quando disponibili. Sui Mac compatibili puoi seguire anche l’utilizzo della GPU.",
+      "Da GPU apri le impostazioni dei controller di gioco. Da DEVICE rilevi le stampanti USB e di rete. STORAGE aggiorna l’elenco dei volumi quando li colleghi, scolleghi o rinomini.",
+      "Con la diagnosi completa del Test Kit esegui controlli automatici e prove guidate, poi condividi i risultati in PDF. Il test di velocità parte automaticamente e può consumare molti dati.",
+      "Prova la tastiera, segui la posizione di ogni dito sul trackpad e verifica movimento, clic, trascinamento e scorrimento del Magic Mouse.",
+      "Prova colori e lampeggio a schermo intero sul monitor scelto, regola la luminosità dei monitor compatibili e verifica il rendering WebGL nel browser.",
+      "I PDF del Report Kit si aprono con un riepilogo di DEVICE. Usa l’indice interattivo per raggiungere i grafici delle ultime 45 letture, anche per le schede nascoste.",
+      "Nel PDF trovi anche le stampanti rilevate e i grafici di luminosità dei DISPLAY, TEMPERATURE, VENTOLE e ALIMENTAZIONE. Salva il file sul Mac o condividilo dall’anteprima."
+    ],
+    "highlights_en": [
+      "The new Mac theme pairs CPU, RAM and STORAGE readings with ring charts on a gradient background. Click a card for details or right-click to rearrange or hide cards.",
+      "Desktop widgets match your theme and keep your custom colors. Preview chart colors as you change them and right-click to restore the defaults.",
+      "Prefer the previous look? Go to Settings → Other → Use classic theme.",
+      "DEVICE shows an illustration of your model, its thermal state and how long it’s been awake and asleep since the last restart.",
+      "In TEMPERATURES, compare readings for CPU, GPU, SSD and BATTERY on one chart, depending on the SENSORS available on your Mac.",
+      "In FANS, compare each fan’s current speed with its limits and the target speed set by macOS.",
+      "On Macs without a built-in battery, POWER shows estimated power draw in watts, input current and Low Power Mode status. The ring compares power draw with the adapter’s rated wattage when available.",
+      "The POWER chart shows the minimum, average and peak power draw for the session. Medium-sized chart widgets also show power draw in watts.",
+      "BATTERY separates Mac power draw, input voltage and current from built-in battery readings. On any Mac, check the charge level of supported USB and Bluetooth accessories.",
+      "In DISPLAY, choose which monitor to track, see how many displays are in use and check their supported resolutions and refresh rates.",
+      "NETWORK shows the Wi‑Fi standard, band, channel, signal strength, noise and transmit rate when available. You can also track GPU usage on supported Macs.",
+      "Open game controller settings from GPU and find USB and network printers in DEVICE. STORAGE updates the volume list when you connect, disconnect or rename a drive.",
+      "Test Kit’s full diagnosis runs automatic checks, guides you through manual tests and saves the results in a shareable PDF. The speed test starts automatically and can use a lot of data.",
+      "Test your keyboard, track each finger on the trackpad and check Magic Mouse movement, clicks, dragging and scrolling.",
+      "Test solid and flashing colors in full screen on your chosen monitor, adjust brightness on supported displays and check WebGL rendering in your browser.",
+      "Report Kit PDFs open with a DEVICE summary. Use the interactive table of contents to jump to charts of the last 45 readings, even for hidden cards.",
+      "The PDF also lists detected printers and includes charts for DISPLAY brightness, TEMPERATURES, FANS and POWER. Save it to your Mac or share it from the preview."
+    ]
+  },
+  {
     "version": "27.0.1",
     "platform": "ios",
     "date": "18/10/2026",
-    "badge": ["latest", "fix"],
+    "badge": "fix",
     "highlights": [
       "Risolto un problema che impediva il corretto funzionamento degli acquisti in-app"
     ],
@@ -15,7 +97,7 @@
     "version": "27.0.1",
     "platform": "macos",
     "date": "18/10/2026",
-    "badge": ["latest", "fix"],
+    "badge": "fix",
     "highlights": [
       "Risolto un problema che impediva il corretto funzionamento degli acquisti in-app"
     ],

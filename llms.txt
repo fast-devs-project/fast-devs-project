@@ -13,7 +13,7 @@ The site is bilingual: Italian by default, English through the language switch. 
 
 ## Device Monitor²
 
-- [Landing page](https://fastdevsproject.com/device-monitor/): free, privacy-first app for monitoring RAM, CPU, GPU, battery, network, storage and sensors in real time on iPhone, iPad, Apple Watch and Mac, with no data collection
+- [Landing page](https://fastdevsproject.com/device-monitor/): free, privacy-first app for monitoring RAM, CPU, GPU, BATTERY, NETWORK, STORAGE and SENSORS in real time on iPhone, iPad, Apple Watch and Mac, with no data collection
 - [App Store](https://apps.apple.com/app/device-monitor/id1522870046): download page
 - [Features](https://fastdevsproject.com/device-monitor/data/features.json): main features
 - [Kits](https://fastdevsproject.com/device-monitor/data/kits.json): optional in-app Kits, one-time purchases with no subscriptions; features can differ by platform

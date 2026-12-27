@@ -1284,9 +1284,10 @@ body::before {
 }
 
 .changelog-item {
+  --version-width: 8.5rem;
   padding: 1.5rem;
   display: grid;
-  grid-template-columns: auto auto 1fr;
+  grid-template-columns: var(--version-width) auto minmax(0, 1fr);
   gap: 1.25rem;
   align-items: flex-start;
 }
@@ -1342,6 +1343,8 @@ body::before {
 
 .changelog-badge {
   display: inline-block;
+  max-width: var(--version-width);
+  text-align: center;
   padding: 2px 8px;
   border-radius: 4px;
   font-size: 0.65rem;
@@ -1369,6 +1372,7 @@ body::before {
 
 .changelog-highlight {
   display: flex;
+  overflow-wrap: anywhere;
   align-items: flex-start;
   gap: 8px;
   font-size: 0.875rem;

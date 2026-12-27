@@ -1,114 +1,146 @@
 [
   {
+    "id": "dashboard",
+    "icon": "dashboard",
+    "title": "Dashboard e temi",
+    "title_en": "Dashboard and themes",
+    "description": "Scegli il tema moderno o classico, trascina le schede per riordinarle e nascondi quelle che non usi. Nel tema moderno gli anelli mostrano le percentuali a colpo d’occhio.",
+    "description_en": "Choose the modern or classic theme, drag cards to rearrange them and hide the ones you don’t use. In the modern theme, rings show percentages at a glance."
+  },
+  {
     "id": "device",
     "icon": "smartphone",
-    "title": "Dispositivo",
-    "title_en": "Device",
-    "description": "Consulta il modello del dispositivo, il tipo di processore, l’architettura e la memoria disponibile.",
-    "description_en": "Check your device’s model, processor, architecture and memory."
+    "title": "DEVICE",
+    "title_en": "DEVICE",
+    "description": "Consulta modello, versione del sistema operativo, stato termico e tempi di attività e riposo dall’ultimo riavvio. Su Mac puoi anche rilevare le stampanti USB e di rete.",
+    "description_en": "Check your device model, OS version, thermal state and time awake and asleep since the last restart. On Mac, you can also detect USB and network printers."
   },
   {
     "id": "sensors",
     "icon": "activity",
-    "title": "Sensori",
-    "title_en": "Sensors",
-    "description": "Leggi in tempo reale i dati dell’accelerometro, del giroscopio, del magnetometro, del barometro e degli altri sensori integrati.",
-    "description_en": "See real-time readings from the accelerometer, gyroscope, magnetometer, barometer and other built-in sensors."
+    "title": "SENSORI",
+    "title_en": "SENSORS",
+    "description": "Scopri quali SENSORI sono disponibili e consulta le letture in tempo reale di accelerometro, giroscopio, magnetometro e barometro.",
+    "description_en": "See which SENSORS are available and check live readings from the accelerometer, gyroscope, magnetometer and barometer."
   },
   {
     "id": "ram",
     "icon": "cpu",
     "title": "RAM",
     "title_en": "RAM",
-    "description": "Controlla l’utilizzo della RAM e libera memoria con un tocco, con un comando rapido di Siri o direttamente da Apple Watch.",
-    "description_en": "Monitor RAM usage and free up memory with a tap, a Siri shortcut or your Apple Watch."
+    "description": "Controlla quanta RAM è in uso, libera o compressa. Quando la pulizia è disponibile, puoi liberare memoria anche dai widget o da Apple Watch.",
+    "description_en": "See how much RAM is in use, free or compressed. When RAM cleanup is available, you can also free up memory from a widget or your Apple Watch."
   },
   {
     "id": "storage",
     "icon": "hard-drive",
-    "title": "Archiviazione",
-    "title_en": "Storage",
-    "description": "Verifica quanto spazio è occupato, quanto è libero e quanto puoi recuperare. Consulta i dettagli delle singole partizioni.",
-    "description_en": "See how much storage is used, how much is free and how much you can reclaim. View details for each partition."
+    "title": "STORAGE",
+    "title_en": "STORAGE",
+    "description": "Confronta lo spazio occupato, libero e recuperabile. Su Mac l’elenco dei volumi si aggiorna quando colleghi, scolleghi o rinomini un disco.",
+    "description_en": "Compare used, free and reclaimable space. On Mac, the volume list updates when you connect, disconnect or rename a drive."
   },
   {
     "id": "cpu",
     "icon": "zap",
     "title": "CPU",
     "title_en": "CPU",
-    "description": "Segui l’utilizzo di ogni core con grafici in tempo reale e consulta i dettagli sull’architettura del processore.",
-    "description_en": "Track usage for each CPU core with real-time charts and view details about the processor architecture."
+    "description": "Segui in tempo reale il carico dei singoli core. Confronta il tempo che la CPU dedica alle app e al sistema con il tempo di inattività.",
+    "description_en": "Track the load on each core in real time. Compare CPU time spent on apps and system tasks with idle time."
   },
   {
     "id": "gpu",
     "icon": "layers",
     "title": "GPU",
     "title_en": "GPU",
-    "description": "Consulta le specifiche del processore grafico del dispositivo. Richiede iOS 17 o versioni successive.",
-    "description_en": "View details about your device’s graphics processor. Requires iOS 17 or later."
+    "description": "Consulta l’architettura della GPU e verifica il supporto per il ray tracing. Sui Mac compatibili puoi monitorare anche l’utilizzo della GPU.",
+    "description_en": "Check the GPU architecture and see whether it supports ray tracing. On supported Macs, you can also monitor GPU usage."
   },
   {
     "id": "network",
     "icon": "wifi",
-    "title": "Rete",
-    "title_en": "Network",
-    "description": "Controlla le connessioni Wi-Fi, cellulari (5G e 4G) e VPN. Visualizza indirizzi IP, SSID e velocità di download e upload. Cerca i dispositivi in rete.",
-    "description_en": "Check Wi-Fi, cellular (5G and 4G) and VPN connections. View IP addresses and the SSID, track download and upload speeds, and scan for devices."
+    "title": "NETWORK",
+    "title_en": "NETWORK",
+    "description": "Verifica gli indirizzi IP, le connessioni Wi-Fi, cellulari e VPN e il traffico in download e upload. Su Mac trovi anche banda, canale e intensità del segnale Wi-Fi.",
+    "description_en": "Check IP addresses, Wi-Fi, cellular and VPN connections, and download and upload speeds. On Mac, see the Wi-Fi band, channel and signal strength."
   },
   {
     "id": "battery",
     "icon": "battery",
-    "title": "Batteria",
-    "title_en": "Battery",
-    "description": "Controlla lo stato di carica e di salute della batteria, i cicli di ricarica e l’autonomia residua stimata. Verifica se è attiva la ricarica rapida.",
-    "description_en": "Check battery status, health, charge cycles and estimated time remaining. See whether fast charging is active."
+    "title": "BATTERIA",
+    "title_en": "BATTERY",
+    "description": "Controlla il livello di carica e lo stato della BATTERIA. Su MacBook trovi anche lo stato di salute e i cicli di ricarica. Su Mac puoi verificare la carica degli accessori USB e Bluetooth compatibili.",
+    "description_en": "Check BATTERY level and charging status. On a MacBook, see battery health and cycle count. On any Mac, check the battery level of supported USB and Bluetooth accessories."
+  },
+  {
+    "id": "power",
+    "icon": "plug",
+    "title": "ALIMENTAZIONE",
+    "title_en": "POWER",
+    "description": "Sui Mac senza batteria integrata, verifica il consumo stimato in watt, la corrente in ingresso e lo stato del risparmio energetico. Confronta i consumi minimi, medi e massimi della sessione.",
+    "description_en": "On Macs without a built-in battery, check estimated power draw in watts, input current and Low Power Mode status. Compare minimum, average and peak power use for the session."
   },
   {
     "id": "display",
     "icon": "monitor",
-    "title": "Display",
-    "title_en": "Display",
-    "description": "Consulta la risoluzione logica e fisica, la frequenza dei fotogrammi, il tipo di schermo (OLED o LCD), la forma degli angoli e la scala di rendering.",
-    "description_en": "Check the logical and physical resolutions, frame rate, display type (OLED or LCD), corner shape and rendering scale."
+    "title": "DISPLAY",
+    "title_en": "DISPLAY",
+    "description": "Verifica risoluzione, frequenza di aggiornamento e luminosità. Su Mac scegli il monitor da seguire. Su iPhone Duo vedi a quale schermo si riferisce la luminosità.",
+    "description_en": "Check resolution, refresh rate and brightness. On Mac, choose which monitor to track. On iPhone Duo, see which screen the brightness reading refers to."
   },
   {
     "id": "camera",
     "icon": "camera",
-    "title": "Fotocamera",
-    "title_en": "Camera",
-    "description": "Verifica la risoluzione, l’apertura e le funzioni supportate da ciascuna fotocamera.",
-    "description_en": "Check the resolution, aperture and supported features of each camera."
+    "title": "FOTOCAMERE",
+    "title_en": "CAMERAS",
+    "description": "Consulta risoluzione, apertura e funzioni di ciascuna fotocamera. Su iPhone Duo puoi distinguere la fotocamera frontale interna da quella esterna.",
+    "description_en": "Check each camera’s resolution, aperture and features. On iPhone Duo, see separate details for the inner and outer front cameras."
+  },
+  {
+    "id": "temperatures",
+    "icon": "thermometer",
+    "title": "TEMPERATURE",
+    "title_en": "TEMPERATURES",
+    "description": "Confronta le TEMPERATURE di CPU, GPU, SSD e BATTERIA in un unico grafico. I valori disponibili dipendono dai SENSORI del Mac.",
+    "description_en": "In TEMPERATURES, compare readings for CPU, GPU, SSD and BATTERY on one chart. Available readings depend on your Mac’s SENSORS."
+  },
+  {
+    "id": "fans",
+    "icon": "fan",
+    "title": "VENTOLE",
+    "title_en": "FANS",
+    "description": "Sui Mac compatibili, apri VENTOLE per vedere la velocità di ogni ventola in giri al minuto. Confrontala con i limiti minimo e massimo e con la velocità richiesta da macOS.",
+    "description_en": "Open FANS on supported Macs to track each fan’s speed in RPM. Compare it with the minimum and maximum speeds and the target set by macOS."
   },
   {
     "id": "widgets",
     "icon": "grid",
     "title": "Widget",
     "title_en": "Widgets",
-    "description": "Tieni d’occhio i dati aggiornati con i widget per la schermata Home (iOS 14 e successivi), la schermata di blocco (iOS 16 e successivi) e StandBy (iOS 17 e successivi).",
-    "description_en": "See the latest readings with widgets for the Home Screen (iOS 14 or later), the Lock Screen (iOS 16 or later) and StandBy (iOS 17 or later)."
+    "description": "Consulta i dati sulla schermata Home, sulla schermata di blocco o sulla Scrivania del Mac. Su iPhone puoi usare i widget anche in modalità StandBy.",
+    "description_en": "Check readings on the Home Screen, on the Lock Screen or on your Mac desktop. On iPhone, you can also use widgets in StandBy."
   },
   {
     "id": "shortcuts",
     "icon": "command",
     "title": "Comandi rapidi e Centro di Controllo",
     "title_en": "Shortcuts & Control Center",
-    "description": "Libera RAM senza aprire l’app grazie ai comandi rapidi di Siri e al Centro di Controllo (iOS 18).",
-    "description_en": "Use Siri Shortcuts or Control Center (iOS 18) to free up RAM without opening the app."
+    "description": "Usa i comandi rapidi di Siri o il Centro di Controllo per liberare RAM senza aprire l’app. Su Mac puoi anche aprire i grafici dal Centro di Controllo.",
+    "description_en": "Use Siri Shortcuts or Control Center to free up RAM without opening the app. On Mac, you can also open charts from Control Center."
   },
   {
     "id": "customization",
     "icon": "sliders",
     "title": "Personalizzazione",
     "title_en": "Customization",
-    "description": "Scegli un’icona per l’app, anche nelle varianti chiara, scura e con tinta di iOS 18, e personalizza i colori dei widget.",
-    "description_en": "Choose an app icon, including light, dark and tinted options in iOS 18, and customize your widget colors."
+    "description": "Scegli un’icona alternativa su iPhone e iPad. Personalizza i colori dei grafici e dei widget, che mantengono le tue scelte anche quando cambi tema.",
+    "description_en": "Choose an alternative app icon on iPhone and iPad. Customize chart and widget colors and keep your choices when you switch themes."
   },
   {
     "id": "quick-actions",
     "icon": "list",
     "title": "Azioni rapide",
     "title_en": "Quick Actions",
-    "description": "Su iPhone, usa il 3D Touch sull’icona dell’app per accedere alle funzioni principali. Su iPad e Mac, usa la barra dei menu.",
-    "description_en": "On iPhone, use 3D Touch on the app icon to access key features. On iPad and Mac, use the menu bar."
+    "description": "Tieni premuta l’icona dell’app su iPhone o iPad per accedere ai grafici di RAM, CPU e STORAGE. Su Mac puoi aprirli dal menu File.",
+    "description_en": "Touch and hold the app icon on iPhone or iPad to access RAM, CPU and STORAGE charts. On Mac, open them from the File menu."
   }
 ]

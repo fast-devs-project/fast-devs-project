@@ -6,23 +6,23 @@
       "screenshots": [
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-0.webp",
-          "alt": "Device Monitor² su iPhone Duo – Informazioni sul dispositivo e sui sensori",
-          "alt_en": "Device Monitor² on iPhone Duo – Device and sensor information"
+          "alt": "Device Monitor² su iPhone Duo – Schede DEVICE e SENSORI",
+          "alt_en": "Device Monitor² on iPhone Duo – DEVICE and SENSORS cards"
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-1.webp",
-          "alt": "Device Monitor² su iPhone Duo – Utilizzo della RAM e dello spazio di archiviazione",
-          "alt_en": "Device Monitor² on iPhone Duo – RAM and storage usage"
+          "alt": "Device Monitor² su iPhone Duo – Utilizzo di RAM e STORAGE",
+          "alt_en": "Device Monitor² on iPhone Duo – RAM and STORAGE usage"
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-2.webp",
-          "alt": "Device Monitor² su iPhone Duo – Utilizzo della CPU, funzioni della GPU e traffico di rete",
-          "alt_en": "Device Monitor² on iPhone Duo – CPU usage, GPU features and network traffic"
+          "alt": "Device Monitor² su iPhone Duo – Utilizzo della CPU, funzioni della GPU e attività di NETWORK",
+          "alt_en": "Device Monitor² on iPhone Duo – CPU usage, GPU features and NETWORK activity"
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-3.webp",
-          "alt": "Device Monitor² su iPhone Duo – Informazioni su batteria, display e fotocamere",
-          "alt_en": "Device Monitor² on iPhone Duo – Battery, display and camera information"
+          "alt": "Device Monitor² su iPhone Duo – Schede BATTERIA, DISPLAY e FOTOCAMERE",
+          "alt_en": "Device Monitor² on iPhone Duo – BATTERY, DISPLAY and CAMERAS cards"
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-4.webp",
@@ -41,8 +41,8 @@
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-7.webp",
-          "alt": "Device Monitor² su iPhone Duo – Test di sensori, audio e periferiche con Test Kit",
-          "alt_en": "Device Monitor² on iPhone Duo – Sensor, audio and peripheral tests with Test Kit"
+          "alt": "Device Monitor² su iPhone Duo – Test Kit con prove per SENSORI, audio e periferiche",
+          "alt_en": "Device Monitor² on iPhone Duo – Test Kit checks for SENSORS, audio and peripherals"
         },
         {
           "url": "images/screenshots/iphone/duo/iphone-duo-8.webp",
@@ -59,23 +59,23 @@
     "screenshots": [
       {
         "url": "images/screenshots/iphone/standard/iphone-0.webp",
-        "alt": "Device Monitor² su iPhone – Informazioni sul dispositivo e sui sensori",
-        "alt_en": "Device Monitor² on iPhone – Device and sensor information"
+        "alt": "Device Monitor² su iPhone – Schede DEVICE e SENSORI",
+        "alt_en": "Device Monitor² on iPhone – DEVICE and SENSORS cards"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-1.webp",
-        "alt": "Device Monitor² su iPhone – Utilizzo della RAM e dello spazio di archiviazione",
-        "alt_en": "Device Monitor² on iPhone – RAM and storage usage"
+        "alt": "Device Monitor² su iPhone – Utilizzo di RAM e STORAGE",
+        "alt_en": "Device Monitor² on iPhone – RAM and STORAGE usage"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-2.webp",
-        "alt": "Device Monitor² su iPhone – Utilizzo della CPU, funzioni della GPU e traffico di rete",
-        "alt_en": "Device Monitor² on iPhone – CPU usage, GPU features and network traffic"
+        "alt": "Device Monitor² su iPhone – Utilizzo della CPU, funzioni della GPU e attività di NETWORK",
+        "alt_en": "Device Monitor² on iPhone – CPU usage, GPU features and NETWORK activity"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-3.webp",
-        "alt": "Device Monitor² su iPhone – Informazioni su batteria, display e fotocamere",
-        "alt_en": "Device Monitor² on iPhone – Battery, display and camera information"
+        "alt": "Device Monitor² su iPhone – Schede BATTERIA, DISPLAY e FOTOCAMERE",
+        "alt_en": "Device Monitor² on iPhone – BATTERY, DISPLAY and CAMERAS cards"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-4.webp",
@@ -94,8 +94,8 @@
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-7.webp",
-        "alt": "Device Monitor² su iPhone – Test di sensori, audio e periferiche con Test Kit",
-        "alt_en": "Device Monitor² on iPhone – Sensor, audio and peripheral tests with Test Kit"
+        "alt": "Device Monitor² su iPhone – Test Kit con prove per SENSORI, audio e periferiche",
+        "alt_en": "Device Monitor² on iPhone – Test Kit checks for SENSORS, audio and peripherals"
       },
       {
         "url": "images/screenshots/iphone/standard/iphone-8.webp",
@@ -114,23 +114,23 @@
     "screenshots": [
       {
         "url": "images/screenshots/ipad/ipad-0.webp",
-        "alt": "Device Monitor² su iPad – Informazioni sul dispositivo e sui sensori",
-        "alt_en": "Device Monitor² on iPad – Device and sensor information"
+        "alt": "Device Monitor² su iPad – Schede DEVICE e SENSORI",
+        "alt_en": "Device Monitor² on iPad – DEVICE and SENSORS cards"
       },
       {
         "url": "images/screenshots/ipad/ipad-1.webp",
-        "alt": "Device Monitor² su iPad – Utilizzo della RAM e dello spazio di archiviazione",
-        "alt_en": "Device Monitor² on iPad – RAM and storage usage"
+        "alt": "Device Monitor² su iPad – Utilizzo di RAM e STORAGE",
+        "alt_en": "Device Monitor² on iPad – RAM and STORAGE usage"
       },
       {
         "url": "images/screenshots/ipad/ipad-2.webp",
-        "alt": "Device Monitor² su iPad – Utilizzo della CPU, funzioni della GPU e traffico di rete",
-        "alt_en": "Device Monitor² on iPad – CPU usage, GPU features and network traffic"
+        "alt": "Device Monitor² su iPad – Utilizzo della CPU, funzioni della GPU e attività di NETWORK",
+        "alt_en": "Device Monitor² on iPad – CPU usage, GPU features and NETWORK activity"
       },
       {
         "url": "images/screenshots/ipad/ipad-3.webp",
-        "alt": "Device Monitor² su iPad – Informazioni su batteria, display e fotocamere",
-        "alt_en": "Device Monitor² on iPad – Battery, display and camera information"
+        "alt": "Device Monitor² su iPad – Schede BATTERIA, DISPLAY e FOTOCAMERE",
+        "alt_en": "Device Monitor² on iPad – BATTERY, DISPLAY and CAMERAS cards"
       },
       {
         "url": "images/screenshots/ipad/ipad-4.webp",
@@ -149,8 +149,8 @@
       },
       {
         "url": "images/screenshots/ipad/ipad-7.webp",
-        "alt": "Device Monitor² su iPad – Test di sensori, audio e periferiche con Test Kit",
-        "alt_en": "Device Monitor² on iPad – Sensor, audio and peripheral tests with Test Kit"
+        "alt": "Device Monitor² su iPad – Test Kit con prove per SENSORI, audio e periferiche",
+        "alt_en": "Device Monitor² on iPad – Test Kit checks for SENSORS, audio and peripherals"
       },
       {
         "url": "images/screenshots/ipad/ipad-8.webp",
@@ -169,13 +169,13 @@
     "screenshots": [
       {
         "url": "images/screenshots/watch/watch-1.webp",
-        "alt": "Device Monitor² su Apple Watch – Informazioni sul dispositivo",
-        "alt_en": "Device Monitor² on Apple Watch – Device information"
+        "alt": "Device Monitor² su Apple Watch – Scheda DEVICE",
+        "alt_en": "Device Monitor² on Apple Watch – DEVICE card"
       },
       {
         "url": "images/screenshots/watch/watch-2.webp",
-        "alt": "Device Monitor² su Apple Watch – Sensori disponibili",
-        "alt_en": "Device Monitor² on Apple Watch – Available sensors"
+        "alt": "Device Monitor² su Apple Watch – SENSORI disponibili",
+        "alt_en": "Device Monitor² on Apple Watch – Available SENSORS"
       },
       {
         "url": "images/screenshots/watch/watch-3.webp",
@@ -184,8 +184,8 @@
       },
       {
         "url": "images/screenshots/watch/watch-4.webp",
-        "alt": "Device Monitor² su Apple Watch – Spazio di archiviazione utilizzato e libero",
-        "alt_en": "Device Monitor² on Apple Watch – Used and free storage"
+        "alt": "Device Monitor² su Apple Watch – STORAGE con spazio utilizzato e libero",
+        "alt_en": "Device Monitor² on Apple Watch – Used and free STORAGE"
       },
       {
         "url": "images/screenshots/watch/watch-5.webp",
@@ -199,13 +199,13 @@
       },
       {
         "url": "images/screenshots/watch/watch-7.webp",
-        "alt": "Device Monitor² su Apple Watch – Velocità di download e upload",
-        "alt_en": "Device Monitor² on Apple Watch – Network download and upload speeds"
+        "alt": "Device Monitor² su Apple Watch – NETWORK con velocità di download e upload",
+        "alt_en": "Device Monitor² on Apple Watch – NETWORK download and upload speeds"
       },
       {
         "url": "images/screenshots/watch/watch-8.webp",
-        "alt": "Device Monitor² su Apple Watch – Dimensioni e risoluzione del display",
-        "alt_en": "Device Monitor² on Apple Watch – Display size and resolution"
+        "alt": "Device Monitor² su Apple Watch – Dimensioni e risoluzione del DISPLAY",
+        "alt_en": "Device Monitor² on Apple Watch – DISPLAY size and resolution"
       },
       {
         "url": "images/screenshots/watch/watch-9.webp",
@@ -224,13 +224,13 @@
     "screenshots": [
       {
         "url": "images/screenshots/mac/mac0.webp",
-        "alt": "Device Monitor² su Mac – Informazioni sul dispositivo e utilizzo della RAM",
-        "alt_en": "Device Monitor² on Mac – Device information and RAM usage"
+        "alt": "Device Monitor² su Mac – Scheda DEVICE e utilizzo della RAM",
+        "alt_en": "Device Monitor² on Mac – DEVICE card and RAM usage"
       },
       {
         "url": "images/screenshots/mac/mac1.webp",
-        "alt": "Device Monitor² su Mac – Utilizzo dello spazio di archiviazione e della CPU",
-        "alt_en": "Device Monitor² on Mac – Storage and CPU usage"
+        "alt": "Device Monitor² su Mac – Utilizzo di STORAGE e CPU",
+        "alt_en": "Device Monitor² on Mac – STORAGE and CPU usage"
       },
       {
         "url": "images/screenshots/mac/mac2.webp",
@@ -239,18 +239,18 @@
       },
       {
         "url": "images/screenshots/mac/mac3.webp",
-        "alt": "Device Monitor² su Mac – Informazioni sulla GPU e sul traffico di rete",
-        "alt_en": "Device Monitor² on Mac – GPU and network activity"
+        "alt": "Device Monitor² su Mac – Attività di GPU e NETWORK",
+        "alt_en": "Device Monitor² on Mac – GPU and NETWORK activity"
       },
       {
         "url": "images/screenshots/mac/mac4.webp",
-        "alt": "Device Monitor² su Mac – Informazioni su batteria, display e fotocamera",
-        "alt_en": "Device Monitor² on Mac – Battery, display and camera information"
+        "alt": "Device Monitor² su Mac – Schede BATTERIA, DISPLAY e FOTOCAMERE",
+        "alt_en": "Device Monitor² on Mac – BATTERY, DISPLAY and CAMERAS cards"
       },
       {
         "url": "images/screenshots/mac/mac5.webp",
-        "alt": "Device Monitor² su Mac – Stato delle batterie del Mac e degli accessori collegati",
-        "alt_en": "Device Monitor² on Mac – Battery status for your Mac and connected accessories"
+        "alt": "Device Monitor² su Mac – BATTERIA del Mac e carica degli accessori collegati",
+        "alt_en": "Device Monitor² on Mac – BATTERY status for your Mac and connected accessories"
       },
       {
         "url": "images/screenshots/mac/mac6.webp",

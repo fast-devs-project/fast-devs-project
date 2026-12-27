@@ -10,6 +10,7 @@ const CACHE_VER = new URL(document.currentScript?.src || window.location.href).s
 /* ——— Feature icon colors ——— */
 const FEATURE_COLORS = {
   device: { bg: 'rgba(59,130,246,0.12)', color: '#3B82F6' },
+  dashboard: { bg: 'rgba(59,130,246,0.12)', color: '#3B82F6' },
   sensors: { bg: 'rgba(139,92,246,0.12)', color: '#8B5CF6' },
   ram: { bg: 'rgba(6,182,212,0.12)', color: '#06B6D4' },
   storage: { bg: 'rgba(16,185,129,0.12)', color: '#10B981' },
@@ -17,6 +18,9 @@ const FEATURE_COLORS = {
   gpu: { bg: 'rgba(236,72,153,0.12)', color: '#EC4899' },
   network: { bg: 'rgba(59,130,246,0.12)', color: '#3B82F6' },
   battery: { bg: 'rgba(132,204,22,0.12)', color: '#84CC16' },
+  power: { bg: 'rgba(245,158,11,0.12)', color: '#F59E0B' },
+  temperatures: { bg: 'rgba(249,115,22,0.12)', color: '#F97316' },
+  fans: { bg: 'rgba(6,182,212,0.12)', color: '#06B6D4' },
   display: { bg: 'rgba(6,182,212,0.12)', color: '#06B6D4' },
   camera: { bg: 'rgba(139,92,246,0.12)', color: '#8B5CF6' },
   widgets: { bg: 'rgba(245,158,11,0.12)', color: '#F59E0B' },
@@ -171,7 +175,7 @@ async function renderKits() {
           ${badgeHtml}
         </div>
         <div class="kit-description">${desc}</div>
-        <ul class="kit-features">${featuresHtml}</ul>
+        ${featuresHtml ? `<ul class="kit-features">${featuresHtml}</ul>` : ''}
       </div>`;
   }).join('');
 
@@ -637,9 +641,9 @@ async function initI18n() {
   });
 }
 
-/* Numeri nel formato della lingua: 4,7 · 44.317 (it) — 4.7 · 44,317 (en) */
+/* Numeri nel formato della lingua: 4,7 · 46.066 (it) — 4.7 · 46,066 (en) */
 function formatNumber(value, lang = _currentLang) {
-  return Number(value).toLocaleString(lang === 'it' ? 'it-IT' : 'en-US');
+  return Number(value).toLocaleString(lang === 'it' ? 'it-IT' : 'en-US', { useGrouping: 'always' });
 }
 
 function t(key) {

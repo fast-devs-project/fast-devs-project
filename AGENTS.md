@@ -76,7 +76,7 @@ Gallery thumbnail aspect ratios (set via `--thumb-ratio` in each site's `renderG
 
 The content of every kit in `device-monitor/data/kits.json` (`description`, `features`, and their `_en` variants) must be reviewed every 3 months against the current App Store descriptions for iOS and macOS, which are the source of truth. Kit features change between app releases, so stale entries are expected.
 
-- **Last review: 2026-10-14.** At session start, if more than 3 months have passed since this date, remind the user that the kits review is due before doing anything else.
+- **Last review: 2026-12-27.** At session start, if more than 3 months have passed since this date, remind the user that the kits review is due before doing anything else.
 - Ask the user for the current App Store descriptions; do not infer kit features from memory or other JSON files.
 - Review each kit individually: remove features no longer listed, add new ones, and keep Italian and English arrays aligned.
 - When a feature differs by platform, use a platform group object instead of a plain string: `{ "platform": "iPhone e iPad", "items": [...] }` (English: `"iPhone and iPad"`, `"Mac"`). Features shared by all platforms stay plain strings listed before the groups.
